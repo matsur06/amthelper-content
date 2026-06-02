@@ -1,0 +1,298 @@
+{
+  "version": "1.0.1",
+  "lastUpdated": "2025-01-15",
+  "modules": [
+    {
+      "id": "meldung",
+      "icon": "map-pin",
+      "iconColor": "#1A4A8A",
+      "iconBg": "#DBE8FA",
+      "label": "Anmeldung / Meldezettel",
+      "labelShort": "Anmeldung",
+      "labelEn": "Address Registration",
+      "labelShortEn": "Registration",
+      "sub": "Wohnsitz anmelden",
+      "subEn": "Register your residence",
+      "badge": "3 Tage",
+      "badgeEn": "3 Days",
+      "urgency": "warn",
+      "description": "Nach dem Einzug musst du deinen Wohnsitz innerhalb von 3 Tagen beim zuständigen Meldeamt anmelden. Dies ist gesetzlich für alle Personen ab 14 Jahren Pflicht.",
+      "descriptionEn": "After moving in, you must register your residence within 3 days at the responsible registration office. This is a legal requirement for all persons aged 14 and above.",
+      "warning": "Frist: Nur 3 Tage nach Einzug zur Anmeldung. Bei Versäumnis droht eine Verwaltungsstrafe.",
+      "warningEn": "Deadline: Only 3 days after moving in to register. Failure to comply may result in an administrative fine.",
+      "steps": [
+        {
+          "title": "Meldezettel herunterladen",
+          "desc": "Das offizielle Formular auf oesterreich.gv.at herunterladen oder beim Meldeamt holen.",
+          "titleEn": "Download registration form",
+          "descEn": "Download the official form from oesterreich.gv.at or collect it at the registration office."
+        },
+        {
+          "title": "Vom Unterkunftgeber unterschreiben lassen",
+          "desc": "Vermieter oder Eigentümer muss das Formular als Unterkunftgeber unterschreiben.",
+          "titleEn": "Get landlord's signature",
+          "descEn": "The landlord or property owner must sign the form as accommodation provider."
+        },
+        {
+          "title": "Zuständiges Meldeamt finden",
+          "desc": "Über den Amtsfinder das richtige Meldeamt für deine neue Adresse suchen und Öffnungszeiten prüfen.",
+          "titleEn": "Find the responsible office",
+          "descEn": "Use the official office finder to locate the correct registration office for your new address."
+        },
+        {
+          "title": "Persönlich erscheinen",
+          "desc": "Zum Meldeamt gehen und alle Dokumente (Meldezettel + Ausweis + Mietvertrag) abgeben.",
+          "titleEn": "Appear in person",
+          "descEn": "Go to the registration office and submit all documents (form + ID + rental contract)."
+        },
+        {
+          "title": "Meldebestätigung aufbewahren",
+          "desc": "Du erhältst eine offizielle Meldebestätigung. Diese wird für viele weitere Behördengänge benötigt.",
+          "titleEn": "Keep the confirmation",
+          "descEn": "You will receive an official registration confirmation. Keep it — you will need it for many other procedures."
+        }
+      ],
+      "docs": [
+        "Ausgefüllter und unterschriebener Meldezettel",
+        "Reisepass oder Personalausweis",
+        "Mietvertrag oder schriftliche Bestätigung des Eigentümers",
+        "Geburtsurkunde (bei Erstanmeldung in Österreich)"
+      ],
+      "docsEn": [
+        "Completed and signed registration form",
+        "Passport or national ID card",
+        "Rental contract or written confirmation from the owner",
+        "Birth certificate (for first registration in Austria)"
+      ],
+      "links": [
+        {
+          "label": "Meldezettel Formular (oesterreich.gv.at)",
+          "url": "https://www.oesterreich.gv.at/themen/leben_in_oesterreich/wohnen/3/Seite.990300.html"
+        },
+        {
+          "label": "Amtsfinder – Meldeamt suchen",
+          "url": "https://www.oesterreich.gv.at/public.html"
+        },
+        {
+          "label": "Alle Infos auf help.gv.at",
+          "url": "https://www.help.gv.at/Portal.Node/hlpd/public/content/36/Seite.360000.html"
+        }
+      ]
+    },
+    {
+      "id": "umzug",
+      "icon": "move",
+      "iconColor": "#5B21B6",
+      "iconBg": "#EDE9FE",
+      "label": "Adresse ändern / Ummeldung",
+      "labelShort": "Ummeldung",
+      "labelEn": "Change of Address",
+      "labelShortEn": "Re-register",
+      "sub": "Wohnsitz ummelden",
+      "subEn": "Update your registered address",
+      "badge": "3 Tage",
+      "badgeEn": "3 Days",
+      "urgency": "warn",
+      "description": "Bei einem Umzug innerhalb Österreichs muss die neue Adresse innerhalb von 3 Tagen beim Meldeamt angemeldet werden. Die alte Anmeldung wird dabei automatisch aufgehoben.",
+      "descriptionEn": "When moving within Austria, the new address must be registered within 3 days at the registration office. The old registration is automatically cancelled.",
+      "warning": "Auch beim Umzug innerhalb derselben Gemeinde gilt die 3-Tage-Frist.",
+      "warningEn": "The 3-day deadline also applies when moving within the same municipality.",
+      "steps": [
+        {
+          "title": "Neuen Meldezettel ausfüllen",
+          "desc": "Gleiches Formular wie bei der Erstanmeldung, jedoch mit der neuen Adresse.",
+          "titleEn": "Fill out a new registration form",
+          "descEn": "Same form as for first registration, but with the new address."
+        },
+        {
+          "title": "Neuen Unterkunftgeber unterschreiben lassen",
+          "desc": "Der neue Vermieter oder Eigentümer muss das Formular gegenzeichnen.",
+          "titleEn": "Get new landlord's signature",
+          "descEn": "The new landlord or property owner must countersign the form."
+        },
+        {
+          "title": "Zum Meldeamt der neuen Gemeinde gehen",
+          "desc": "Die Ummeldung erfolgt am Meldeamt der neuen Adresse – alte Anmeldung wird automatisch aufgehoben.",
+          "titleEn": "Go to the new registration office",
+          "descEn": "Re-registration is done at the office of the new address — old registration is automatically cancelled."
+        },
+        {
+          "title": "Neue Meldebestätigung und Adresse aktualisieren",
+          "desc": "Neue Bestätigung aufbewahren und Adresse bei Arbeitgeber, Bank, Versicherungen usw. mitteilen.",
+          "titleEn": "Keep new confirmation and update address",
+          "descEn": "Keep the new confirmation and notify your employer, bank, insurance, etc. of the new address."
+        }
+      ],
+      "docs": [
+        "Ausgefüllter Meldezettel (neue Adresse, unterschrieben)",
+        "Reisepass oder Personalausweis",
+        "Mietvertrag neue Wohnung"
+      ],
+      "docsEn": [
+        "Completed registration form (new address, signed)",
+        "Passport or national ID card",
+        "Rental contract for new apartment"
+      ],
+      "links": [
+        {
+          "label": "Ummeldung – oesterreich.gv.at",
+          "url": "https://www.oesterreich.gv.at/themen/leben_in_oesterreich/wohnen/3/Seite.990310.html"
+        },
+        {
+          "label": "Amtsfinder",
+          "url": "https://www.oesterreich.gv.at/public.html"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "icon": "users",
+      "iconColor": "#15803D",
+      "iconBg": "#DCFCE7",
+      "label": "Familienbeihilfe",
+      "labelShort": "Familienbeihilfe",
+      "labelEn": "Family Allowance",
+      "labelShortEn": "Family Allowance",
+      "sub": "Kinderbeihilfe beantragen",
+      "subEn": "Apply for child benefit",
+      "badge": "Laufend",
+      "badgeEn": "Ongoing",
+      "urgency": "info",
+      "description": "Familienbeihilfe ist eine staatliche Unterstützung für Familien mit Kindern bis 24 Jahre. Der Antrag wird beim zuständigen Finanzamt oder online über FinanzOnline gestellt.",
+      "descriptionEn": "Family allowance is a state subsidy for families with children up to age 24. Applications are submitted to the local tax office or online via FinanzOnline.",
+      "warning": "Tipp: Familienbeihilfe kann rückwirkend für bis zu 5 Jahre beantragt werden.",
+      "warningEn": "Tip: Family allowance can be applied for retroactively for up to 5 years.",
+      "steps": [
+        {
+          "title": "Anspruch prüfen",
+          "desc": "Sicherstellen, dass du und dein Kind die Voraussetzungen erfüllen (Wohnsitz in Österreich, österreichische Staatsbürgerschaft oder entsprechender Aufenthaltstitel).",
+          "titleEn": "Check eligibility",
+          "descEn": "Ensure you and your child meet the requirements (residence in Austria, Austrian citizenship or appropriate residence permit)."
+        },
+        {
+          "title": "Formular Beih 1 ausfüllen",
+          "desc": "Das offizielle Antragsformular auf der Website des BMF herunterladen und vollständig ausfüllen.",
+          "titleEn": "Complete form Beih 1",
+          "descEn": "Download the official application form from the BMF website and complete it fully."
+        },
+        {
+          "title": "Unterlagen zusammenstellen",
+          "desc": "Alle erforderlichen Dokumente aus der Liste unten bereithalten.",
+          "titleEn": "Gather required documents",
+          "descEn": "Prepare all required documents from the list below."
+        },
+        {
+          "title": "Antrag einreichen",
+          "desc": "Beim zuständigen Finanzamt persönlich oder per Post einreichen, oder online via FinanzOnline.",
+          "titleEn": "Submit the application",
+          "descEn": "Submit in person or by post to the local tax office, or online via FinanzOnline."
+        },
+        {
+          "title": "Bescheid abwarten",
+          "desc": "Nach Prüfung erhältst du einen Bescheid. Bei Ablehnung hast du das Recht auf Beschwerde.",
+          "titleEn": "Await the decision",
+          "descEn": "After review you will receive a written decision. You have the right to appeal if rejected."
+        }
+      ],
+      "docs": [
+        "Ausgefülltes Formular Beih 1",
+        "Geburtsurkunde des Kindes",
+        "Meldebestätigung (Kind und Antragsteller)",
+        "Reisepass oder Personalausweis",
+        "Schulbesuchsbestätigung oder Studienbestätigung (ab 15 Jahre)"
+      ],
+      "docsEn": [
+        "Completed form Beih 1",
+        "Child's birth certificate",
+        "Registration confirmation (child and applicant)",
+        "Passport or national ID card",
+        "School or university enrolment confirmation (from age 15)"
+      ],
+      "links": [
+        {
+          "label": "Formular Beih 1 herunterladen (BMF)",
+          "url": "https://www.bmf.gv.at/services/formulare.html"
+        },
+        {
+          "label": "Familienbeihilfe – help.gv.at",
+          "url": "https://www.help.gv.at/Portal.Node/hlpd/public/content/40/Seite.400000.html"
+        },
+        {
+          "label": "FinanzOnline – Online beantragen",
+          "url": "https://finanzonline.bmf.gv.at"
+        }
+      ]
+    },
+    {
+      "id": "tax",
+      "icon": "tax",
+      "iconColor": "#B45309",
+      "iconBg": "#FEF3C7",
+      "label": "Einkommensteuererklärung",
+      "labelShort": "Steuererklärung",
+      "labelEn": "Income Tax Return",
+      "labelShortEn": "Tax Return",
+      "sub": "Steuerrückerstattung beantragen",
+      "subEn": "Claim your tax refund",
+      "badge": "30. Juni",
+      "badgeEn": "Jun 30",
+      "urgency": "warn",
+      "description": "Die Einkommensteuererklärung kann in Österreich online über FinanzOnline eingereicht werden. Viele Kosten lassen sich als Werbungskosten oder Sonderausgaben absetzen.",
+      "descriptionEn": "Income tax returns in Austria can be filed online via FinanzOnline. Many expenses can be deducted as business expenses or special expenditures.",
+      "warning": "Frist: Papiervariante bis 30. April, FinanzOnline bis 30. Juni des Folgejahres. Verlängerung über Steuerberater möglich.",
+      "warningEn": "Deadline: Paper submission by April 30, FinanzOnline by June 30 of the following year. Extension possible through a tax advisor.",
+      "steps": [
+        {
+          "title": "FinanzOnline-Zugang einrichten",
+          "desc": "Registrierung auf finanzonline.bmf.gv.at mit ID Austria oder postalischem Zugangscode.",
+          "titleEn": "Set up FinanzOnline access",
+          "descEn": "Register at finanzonline.bmf.gv.at using ID Austria or a postal access code."
+        },
+        {
+          "title": "Lohnzettel und Belege sammeln",
+          "desc": "Lohnzettel L16 vom Arbeitgeber sowie alle Belege für Werbungskosten und Sonderausgaben bereithalten.",
+          "titleEn": "Gather payslips and receipts",
+          "descEn": "Collect payslip L16 from your employer and all receipts for deductible expenses."
+        },
+        {
+          "title": "Formular E1 ausfüllen",
+          "desc": "In FinanzOnline das Formular E1 ausfüllen, oder vereinfachte Tools wie TaxFix oder Wundertax nutzen.",
+          "titleEn": "Complete form E1",
+          "descEn": "Fill out form E1 in FinanzOnline, or use simplified tools like TaxFix or Wundertax."
+        },
+        {
+          "title": "Einreichen und Bescheid abwarten",
+          "desc": "Die Bearbeitung dauert in der Regel einige Wochen. Der Bescheid kommt per Post oder in FinanzOnline.",
+          "titleEn": "Submit and await assessment",
+          "descEn": "Processing usually takes a few weeks. The assessment arrives by post or in FinanzOnline."
+        }
+      ],
+      "docs": [
+        "Lohnzettel vom Arbeitgeber (Formular L16)",
+        "Nachweise für Werbungskosten (Jobticket, Fachliteratur, Homeoffice-Pauschale)",
+        "Belege für Sonderausgaben (Spenden, Versicherungen, Kirchenbeitrag)",
+        "Kontoverbindung für Rückerstattung (IBAN)"
+      ],
+      "docsEn": [
+        "Payslip from employer (form L16)",
+        "Proof of business expenses (job ticket, professional literature, home office allowance)",
+        "Receipts for special expenditures (donations, insurance, church tax)",
+        "Bank account for refund (IBAN)"
+      ],
+      "links": [
+        {
+          "label": "FinanzOnline – Online Steuererklärung",
+          "url": "https://finanzonline.bmf.gv.at"
+        },
+        {
+          "label": "Einkommensteuer – help.gv.at",
+          "url": "https://www.help.gv.at/Portal.Node/hlpd/public/content/8/Seite.080210.html"
+        },
+        {
+          "label": "TaxFix – Vereinfachtes Online-Tool",
+          "url": "https://taxfix.at"
+        }
+      ]
+    }
+  ]
+}
