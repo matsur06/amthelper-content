@@ -1,290 +1,2376 @@
 {
-  "version": "1.1.0",
-  "lastUpdated": "2026-06-02",
+  "version": "1.4.0",
+  "lastUpdated": "2026-06-03",
   "modules": [
     {
       "id": "meldung",
       "icon": "map-pin",
       "iconColor": "#1A4A8A",
       "iconBg": "#DBE8FA",
-      "label": "Wohnsitz anmelden",
-      "labelShort": "Anmeldung",
-      "labelEn": "Register Residence",
-      "labelShortEn": "Registration",
-      "sub": "Neuen Haupt- oder Nebenwohnsitz melden",
-      "subEn": "Register a new main or secondary residence",
-      "badge": "3 Tage",
-      "badgeEn": "3 Days",
       "urgency": "warn",
-      "description": "Wenn du in Österreich in eine Wohnung, ein Haus oder ein Zimmer einziehst, musst du deinen Wohnsitz normalerweise innerhalb von drei Tagen anmelden. Das geht je nach Fall online oder mit Meldezettel bei der Meldebehörde.",
-      "descriptionEn": "If you move into an apartment, house, or room in Austria, you usually have to register your residence within three days. Depending on the case, this can be done online or with a registration form at the authority.",
-      "warning": "Wichtig: Für einen neuen Wohnsitz gilt normalerweise die 3-Tage-Frist. Wenn du das versäumst, kann es teuer werden.",
-      "warningEn": "Important: A new residence usually has to be registered within three days. Missing the deadline can lead to a fine.",
-      "steps": [
-        {
-          "title": "Prüfen, ob du online melden kannst",
-          "desc": "Mit ID Austria oder EU Login kannst du viele Meldevorgänge direkt online erledigen.",
-          "titleEn": "Check whether you can do it online",
-          "descEn": "With ID Austria or EU Login, many residence registrations can be completed online."
+      "translations": {
+        "de": {
+          "label": "Wohnsitz anmelden",
+          "labelShort": "Anmeldung",
+          "sub": "Neuen Haupt- oder Nebenwohnsitz melden",
+          "badge": "3 Tage",
+          "description": "Wenn du in Österreich in eine Wohnung, ein Haus oder ein Zimmer einziehst, musst du deinen Wohnsitz normalerweise innerhalb von drei Tagen anmelden. Das geht je nach Fall online oder mit Meldezettel bei der Meldebehörde.",
+          "warning": "Wichtig: Für einen neuen Wohnsitz gilt normalerweise die 3-Tage-Frist. Wenn du das versäumst, kann es teuer werden.",
+          "steps": [
+            {
+              "title": "Prüfen, ob du online melden kannst",
+              "desc": "Mit ID Austria oder EU Login kannst du viele Meldevorgänge direkt online erledigen."
+            },
+            {
+              "title": "Meldezettel vorbereiten",
+              "desc": "Wenn du nicht online meldest, füll den Meldezettel aus und lass ihn vom Unterkunftgeber unterschreiben."
+            },
+            {
+              "title": "Unterlagen bereitlegen",
+              "desc": "Halte Ausweis und, falls nötig, weitere Nachweise für die Meldung bereit."
+            },
+            {
+              "title": "Meldung erledigen",
+              "desc": "Erledige die Anmeldung online oder gib die Unterlagen bei der zuständigen Meldebehörde ab."
+            },
+            {
+              "title": "Bestätigung speichern",
+              "desc": "Heb die Meldebestätigung gut auf. Du brauchst sie oft später noch einmal."
+            }
+          ],
+          "docs": [
+            "Meldezettel (wenn du nicht online meldest)",
+            "Reisepass oder Personalausweis",
+            "Unterschrift des Unterkunftgebers",
+            "Je nach Fall weitere Nachweise"
+          ],
+          "links": [
+            {
+              "label": "Wohnsitz ändern - Online-Services und Überblick",
+              "url": "https://www.oesterreich.gv.at/landingpages/meldewesen.html/"
+            },
+            {
+              "label": "Anmeldung eines neuen Wohnsitzes",
+              "url": "https://eausweise.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/an__abmeldung_des_wohnsitzes/Seite.1180200.html"
+            },
+            {
+              "label": "Meldezettel Formular",
+              "url": "https://www.oesterreich.gv.at/dam/jcr%3Ad0c97509-1a04-4b5a-8626-8a5f9e6b4b39/Meldezettel_2023_ausfuellbar.pdf"
+            }
+          ]
         },
-        {
-          "title": "Meldezettel vorbereiten",
-          "desc": "Wenn du nicht online meldest, füll den Meldezettel aus und lass ihn vom Unterkunftgeber unterschreiben.",
-          "titleEn": "Prepare the registration form",
-          "descEn": "If you are not registering online, fill out the form and get it signed by the accommodation provider."
+        "en": {
+          "label": "Register Residence",
+          "labelShort": "Registration",
+          "sub": "Register a new main or secondary residence",
+          "badge": "3 Days",
+          "description": "If you move into an apartment, house, or room in Austria, you usually have to register your residence within three days. Depending on the case, this can be done online or with a registration form at the authority.",
+          "warning": "Important: A new residence usually has to be registered within three days. Missing the deadline can lead to a fine.",
+          "steps": [
+            {
+              "title": "Check whether you can do it online",
+              "desc": "With ID Austria or EU Login, many residence registrations can be completed online."
+            },
+            {
+              "title": "Prepare the registration form",
+              "desc": "If you are not registering online, fill out the form and get it signed by the accommodation provider."
+            },
+            {
+              "title": "Prepare your documents",
+              "desc": "Have your ID and any other required documents ready."
+            },
+            {
+              "title": "Complete the registration",
+              "desc": "Complete the registration online or submit the documents to the responsible authority."
+            },
+            {
+              "title": "Keep the confirmation",
+              "desc": "Keep the registration confirmation. You will often need it again later."
+            }
+          ],
+          "docs": [
+            "Registration form (if you do not register online)",
+            "Passport or ID card",
+            "Signature of the accommodation provider",
+            "Additional documents depending on the case"
+          ],
+          "links": [
+            {
+              "label": "Wohnsitz ändern - Online-Services und Überblick",
+              "url": "https://www.oesterreich.gv.at/landingpages/meldewesen.html/"
+            },
+            {
+              "label": "Anmeldung eines neuen Wohnsitzes",
+              "url": "https://eausweise.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/an__abmeldung_des_wohnsitzes/Seite.1180200.html"
+            },
+            {
+              "label": "Meldezettel Formular",
+              "url": "https://www.oesterreich.gv.at/dam/jcr%3Ad0c97509-1a04-4b5a-8626-8a5f9e6b4b39/Meldezettel_2023_ausfuellbar.pdf"
+            }
+          ]
         },
-        {
-          "title": "Unterlagen bereitlegen",
-          "desc": "Halte Ausweis und, falls nötig, weitere Nachweise für die Meldung bereit.",
-          "titleEn": "Prepare your documents",
-          "descEn": "Have your ID and any other required documents ready."
+        "ru": {
+          "label": "Регистрация места жительства",
+          "labelShort": "Регистрация",
+          "sub": "Сообщить о новом основном или дополнительном месте жительства",
+          "badge": "3 дня",
+          "description": "Если вы въезжаете в квартиру, дом или комнату в Австрии, обычно нужно зарегистрировать место жительства в течение трёх дней. В зависимости от ситуации это можно сделать онлайн или с формой Meldezettel в регистрационном органе.",
+          "warning": "Важно: для нового места жительства обычно действует срок 3 дня. За пропуск срока может быть штраф.",
+          "steps": [
+            {
+              "title": "Проверьте, можно ли подать регистрацию онлайн",
+              "desc": "С ID Austria или EU Login многие регистрационные действия можно выполнить онлайн."
+            },
+            {
+              "title": "Подготовьте форму Meldezettel",
+              "desc": "Если вы не подаёте регистрацию онлайн, заполните Meldezettel и получите подпись владельца жилья."
+            },
+            {
+              "title": "Подготовьте документы",
+              "desc": "Подготовьте удостоверение личности и, если нужно, дополнительные подтверждения."
+            },
+            {
+              "title": "Завершите регистрацию",
+              "desc": "Подайте регистрацию онлайн или отнесите документы в компетентный регистрационный орган."
+            },
+            {
+              "title": "Сохраните подтверждение",
+              "desc": "Храните подтверждение регистрации, оно ещё часто пригодится."
+            }
+          ],
+          "docs": [
+            "Форма Meldezettel (если подача не онлайн)",
+            "Загранпаспорт или удостоверение личности",
+            "Подпись владельца жилья",
+            "При необходимости дополнительные подтверждения"
+          ],
+          "links": [
+            {
+              "label": "Изменение места жительства - онлайн-сервисы и обзор",
+              "url": "https://www.oesterreich.gv.at/landingpages/meldewesen.html/"
+            },
+            {
+              "label": "Регистрация нового места жительства",
+              "url": "https://eausweise.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/an__abmeldung_des_wohnsitzes/Seite.1180200.html"
+            },
+            {
+              "label": "Форма Meldezettel - PDF",
+              "url": "https://www.oesterreich.gv.at/dam/jcr%3Ad0c97509-1a04-4b5a-8626-8a5f9e6b4b39/Meldezettel_2023_ausfuellbar.pdf"
+            }
+          ]
         },
-        {
-          "title": "Meldung erledigen",
-          "desc": "Erledige die Anmeldung online oder gib die Unterlagen bei der zuständigen Meldebehörde ab.",
-          "titleEn": "Complete the registration",
-          "descEn": "Complete the registration online or submit the documents to the responsible authority."
+        "tr": {
+          "label": "İkamet kaydı yaptırma",
+          "labelShort": "Kayıt",
+          "sub": "Yeni ana veya yan ikamet adresini bildirme",
+          "badge": "3 gün",
+          "description": "Avusturya’da bir daireye, eve veya odaya taşınırsanız, genelde ikamet adresinizi üç gün içinde bildirmeniz gerekir. Duruma göre bu işlem çevrim içi ya da Meldezettel formu ile yapılabilir.",
+          "warning": "Önemli: Yeni ikamet için genelde 3 günlük süre vardır. Süre kaçırılırsa para cezası olabilir.",
+          "steps": [
+            {
+              "title": "Çevrim içi başvurunun mümkün olup olmadığını kontrol et",
+              "desc": "ID Austria veya EU Login ile birçok kayıt işlemi doğrudan çevrim içi yapılabilir."
+            },
+            {
+              "title": "Meldezettel formunu hazırla",
+              "desc": "Çevrim içi başvurmuyorsanız Meldezettel formunu doldurun ve konut sağlayıcısına imzalatın."
+            },
+            {
+              "title": "Belgeleri hazırla",
+              "desc": "Kimliğinizi ve gerekiyorsa diğer belgeleri hazır bulundurun."
+            },
+            {
+              "title": "Kaydı tamamla",
+              "desc": "Başvuruyu çevrim içi tamamlayın ya da belgeleri yetkili makama teslim edin."
+            },
+            {
+              "title": "Onayı sakla",
+              "desc": "Kayıt onayını saklayın; daha sonra tekrar gerekebilir."
+            }
+          ],
+          "docs": [
+            "Meldezettel formu (çevrim içi başvuru yoksa)",
+            "Pasaport veya kimlik kartı",
+            "Konut sağlayıcısının imzası",
+            "Gerekirse ek belgeler"
+          ],
+          "links": [
+            {
+              "label": "İkamet değişikliği - çevrim içi hizmetler ve genel bakış",
+              "url": "https://www.oesterreich.gv.at/landingpages/meldewesen.html/"
+            },
+            {
+              "label": "Yeni ikamet kaydı",
+              "url": "https://eausweise.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/an__abmeldung_des_wohnsitzes/Seite.1180200.html"
+            },
+            {
+              "label": "Meldezettel formu - PDF",
+              "url": "https://www.oesterreich.gv.at/dam/jcr%3Ad0c97509-1a04-4b5a-8626-8a5f9e6b4b39/Meldezettel_2023_ausfuellbar.pdf"
+            }
+          ]
         },
-        {
-          "title": "Bestätigung speichern",
-          "desc": "Heb die Meldebestätigung gut auf. Du brauchst sie oft später noch einmal.",
-          "titleEn": "Keep the confirmation",
-          "descEn": "Keep the registration confirmation. You will often need it again later."
+        "uk": {
+          "label": "Реєстрація місця проживання",
+          "labelShort": "Реєстрація",
+          "sub": "Повідомити про нове основне або додаткове місце проживання",
+          "badge": "3 дні",
+          "description": "Якщо ви заселяєтеся в квартиру, будинок або кімнату в Австрії, зазвичай потрібно зареєструвати місце проживання протягом трьох днів. Залежно від ситуації це можна зробити онлайн або за допомогою форми Meldezettel.",
+          "warning": "Важливо: для нового місця проживання зазвичай діє строк 3 дні. За пропуск строку можливий штраф.",
+          "steps": [
+            {
+              "title": "Перевірте, чи можна зареєструватися онлайн",
+              "desc": "За допомогою ID Austria або EU Login багато реєстраційних дій можна зробити онлайн."
+            },
+            {
+              "title": "Підготуйте форму Meldezettel",
+              "desc": "Якщо ви не подаєте реєстрацію онлайн, заповніть Meldezettel і отримайте підпис власника житла."
+            },
+            {
+              "title": "Підготуйте документи",
+              "desc": "Підготуйте документ, що посвідчує особу, та за потреби інші підтвердження."
+            },
+            {
+              "title": "Завершіть реєстрацію",
+              "desc": "Завершіть реєстрацію онлайн або подайте документи до компетентного органу."
+            },
+            {
+              "title": "Збережіть підтвердження",
+              "desc": "Збережіть підтвердження реєстрації, воно ще часто знадобиться."
+            }
+          ],
+          "docs": [
+            "Форма Meldezettel (якщо не подаєте онлайн)",
+            "Закордонний паспорт або посвідчення особи",
+            "Підпис власника житла",
+            "За потреби додаткові підтвердження"
+          ],
+          "links": [
+            {
+              "label": "Зміна місця проживання - онлайн-сервіси та огляд",
+              "url": "https://www.oesterreich.gv.at/landingpages/meldewesen.html/"
+            },
+            {
+              "label": "Реєстрація нового місця проживання",
+              "url": "https://eausweise.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/an__abmeldung_des_wohnsitzes/Seite.1180200.html"
+            },
+            {
+              "label": "Форма Meldezettel - PDF",
+              "url": "https://www.oesterreich.gv.at/dam/jcr%3Ad0c97509-1a04-4b5a-8626-8a5f9e6b4b39/Meldezettel_2023_ausfuellbar.pdf"
+            }
+          ]
+        },
+        "ar": {
+          "label": "تسجيل محل السكن",
+          "labelShort": "التسجيل",
+          "sub": "الإبلاغ عن سكن رئيسي أو ثانوي جديد",
+          "badge": "3 أيام",
+          "description": "إذا انتقلت إلى شقة أو منزل أو غرفة في النمسا، فعادةً يجب تسجيل محل سكنك خلال ثلاثة أيام. ويمكن القيام بذلك حسب الحالة عبر الإنترنت أو باستخدام نموذج Meldezettel لدى الجهة المختصة.",
+          "warning": "مهم: عادةً ما يسري أجل 3 أيام للسكن الجديد. وقد يؤدي تجاوز المهلة إلى غرامة.",
+          "steps": [
+            {
+              "title": "تحقق مما إذا كان يمكن التسجيل عبر الإنترنت",
+              "desc": "باستخدام ID Austria أو EU Login يمكن إنجاز كثير من إجراءات التسجيل عبر الإنترنت."
+            },
+            {
+              "title": "حضّر نموذج Meldezettel",
+              "desc": "إذا لم تكن ستسجل عبر الإنترنت، فاملأ نموذج Meldezettel واحصل على توقيع صاحب السكن."
+            },
+            {
+              "title": "حضّر المستندات",
+              "desc": "جهّز إثبات الهوية وأي مستندات إضافية مطلوبة."
+            },
+            {
+              "title": "أكمل التسجيل",
+              "desc": "أكمل التسجيل عبر الإنترنت أو سلّم المستندات إلى الجهة المختصة."
+            },
+            {
+              "title": "احتفظ بالتأكيد",
+              "desc": "احتفظ بتأكيد التسجيل لأنك قد تحتاج إليه لاحقًا."
+            }
+          ],
+          "docs": [
+            "نموذج Meldezettel (إذا لم يكن التسجيل عبر الإنترنت)",
+            "جواز السفر أو بطاقة الهوية",
+            "توقيع صاحب السكن",
+            "مستندات إضافية عند الحاجة"
+          ],
+          "links": [
+            {
+              "label": "تغيير محل السكن - الخدمات الإلكترونية ونظرة عامة",
+              "url": "https://www.oesterreich.gv.at/landingpages/meldewesen.html/"
+            },
+            {
+              "label": "تسجيل محل سكن جديد",
+              "url": "https://eausweise.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/an__abmeldung_des_wohnsitzes/Seite.1180200.html"
+            },
+            {
+              "label": "نموذج Meldezettel - PDF",
+              "url": "https://www.oesterreich.gv.at/dam/jcr%3Ad0c97509-1a04-4b5a-8626-8a5f9e6b4b39/Meldezettel_2023_ausfuellbar.pdf"
+            }
+          ]
         }
-      ],
-      "docs": [
-        "Meldezettel (wenn du nicht online meldest)",
-        "Reisepass oder Personalausweis",
-        "Unterschrift des Unterkunftgebers",
-        "Je nach Fall weitere Nachweise"
-      ],
-      "docsEn": [
-        "Registration form (if you do not register online)",
-        "Passport or ID card",
-        "Signature of the accommodation provider",
-        "Additional documents depending on the case"
-      ],
-      "links": [
-        {
-          "label": "Wohnsitz ändern - Online-Services und Überblick",
-          "url": "https://www.oesterreich.gv.at/landingpages/meldewesen.html/"
-        },
-        {
-          "label": "Anmeldung eines neuen Wohnsitzes",
-          "url": "https://eausweise.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/an__abmeldung_des_wohnsitzes/Seite.1180200.html"
-        },
-        {
-          "label": "Meldezettel Formular",
-          "url": "https://www.oesterreich.gv.at/dam/jcr%3Ad0c97509-1a04-4b5a-8626-8a5f9e6b4b39/Meldezettel_2023_ausfuellbar.pdf"
-        }
-      ]
+      }
     },
     {
       "id": "umzug",
       "icon": "move",
       "iconColor": "#5B21B6",
       "iconBg": "#EDE9FE",
-      "label": "Wohnsitz ändern / Ummeldung",
-      "labelShort": "Wohnsitz ändern",
-      "labelEn": "Change Residence",
-      "labelShortEn": "Change Residence",
-      "sub": "Bei Umzug oder Wechsel von Haupt- und Nebenwohnsitz",
-      "subEn": "For moving or changing residence status",
-      "badge": "3 Tage / 1 Monat",
-      "badgeEn": "3 Days / 1 Month",
       "urgency": "warn",
-      "description": "Wenn du in Österreich umziehst, musst du die neue Adresse normalerweise innerhalb von drei Tagen melden. Wenn du nur Hauptwohnsitz und Nebenwohnsitz änderst, gelten je nach Fall andere Fristen.",
-      "descriptionEn": "If you move within Austria, the new address usually has to be registered within three days. If you only change the status between main and secondary residence, different deadlines may apply.",
-      "warning": "Wichtig: Neuer Wohnsitz meist innerhalb von 3 Tagen. Beim Wechsel Hauptwohnsitz/Nebenwohnsitz kann auch eine 1-Monats-Frist relevant sein.",
-      "warningEn": "Important: A new residence is usually subject to a 3-day deadline. Switching between main and secondary residence may involve a 1-month deadline.",
-      "steps": [
-        {
-          "title": "Fall klären",
-          "desc": "Prüf zuerst, ob du wirklich umziehst oder nur den Status von Haupt- und Nebenwohnsitz änderst.",
-          "titleEn": "Clarify your case",
-          "descEn": "First check whether you are moving or only changing the status of an existing residence."
+      "translations": {
+        "de": {
+          "label": "Wohnsitz ändern / Ummeldung",
+          "labelShort": "Wohnsitz ändern",
+          "sub": "Bei Umzug oder Wechsel von Haupt- und Nebenwohnsitz",
+          "badge": "3 Tage / 1 Monat",
+          "description": "Wenn du in Österreich umziehst, musst du die neue Adresse normalerweise innerhalb von drei Tagen melden. Wenn du nur Hauptwohnsitz und Nebenwohnsitz änderst, gelten je nach Fall andere Fristen.",
+          "warning": "Wichtig: Neuer Wohnsitz meist innerhalb von 3 Tagen. Beim Wechsel Hauptwohnsitz/Nebenwohnsitz kann auch eine 1-Monats-Frist relevant sein.",
+          "steps": [
+            {
+              "title": "Fall klären",
+              "desc": "Prüf zuerst, ob du wirklich umziehst oder nur den Status von Haupt- und Nebenwohnsitz änderst."
+            },
+            {
+              "title": "Online-Service oder Meldezettel wählen",
+              "desc": "Viele Änderungen gehen online. Sonst brauchst du wieder den Meldezettel."
+            },
+            {
+              "title": "Neue Adresse melden",
+              "desc": "Melde die neue Adresse bei der zuständigen Behörde oder online über den offiziellen Service."
+            },
+            {
+              "title": "Änderungen im Alltag nachziehen",
+              "desc": "Denk danach auch an Bank, Versicherung, Arbeitgeber und andere Stellen."
+            }
+          ],
+          "docs": [
+            "Meldezettel mit neuer Adresse (wenn du nicht online meldest)",
+            "Reisepass oder Personalausweis",
+            "Unterschrift des neuen Unterkunftgebers"
+          ],
+          "links": [
+            {
+              "label": "Wohnsitz ändern - offizieller Überblick",
+              "url": "https://www.oesterreich.gv.at/landingpages/meldewesen.html/"
+            },
+            {
+              "label": "Nach dem Umzug - Checkliste",
+              "url": "https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/umzug/3/Seite.180520/"
+            }
+          ]
         },
-        {
-          "title": "Online-Service oder Meldezettel wählen",
-          "desc": "Viele Änderungen gehen online. Sonst brauchst du wieder den Meldezettel.",
-          "titleEn": "Choose online service or registration form",
-          "descEn": "Many changes can be done online. Otherwise, you will need the registration form again."
+        "en": {
+          "label": "Change Residence",
+          "labelShort": "Change Residence",
+          "sub": "For moving or changing residence status",
+          "badge": "3 Days / 1 Month",
+          "description": "If you move within Austria, the new address usually has to be registered within three days. If you only change the status between main and secondary residence, different deadlines may apply.",
+          "warning": "Important: A new residence is usually subject to a 3-day deadline. Switching between main and secondary residence may involve a 1-month deadline.",
+          "steps": [
+            {
+              "title": "Clarify your case",
+              "desc": "First check whether you are moving or only changing the status of an existing residence."
+            },
+            {
+              "title": "Choose online service or registration form",
+              "desc": "Many changes can be done online. Otherwise, you will need the registration form again."
+            },
+            {
+              "title": "Register the new address",
+              "desc": "Register the new address with the responsible authority or through the official online service."
+            },
+            {
+              "title": "Update other places",
+              "desc": "Afterwards, also update your bank, insurance, employer, and other institutions."
+            }
+          ],
+          "docs": [
+            "Registration form with the new address (if you do not register online)",
+            "Passport or ID card",
+            "Signature of the new accommodation provider"
+          ],
+          "links": [
+            {
+              "label": "Wohnsitz ändern - offizieller Überblick",
+              "url": "https://www.oesterreich.gv.at/landingpages/meldewesen.html/"
+            },
+            {
+              "label": "Nach dem Umzug - Checkliste",
+              "url": "https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/umzug/3/Seite.180520/"
+            }
+          ]
         },
-        {
-          "title": "Neue Adresse melden",
-          "desc": "Melde die neue Adresse bei der zuständigen Behörde oder online über den offiziellen Service.",
-          "titleEn": "Register the new address",
-          "descEn": "Register the new address with the responsible authority or through the official online service."
+        "ru": {
+          "label": "Изменение адреса / перерегистрация",
+          "labelShort": "Смена адреса",
+          "sub": "При переезде или смене статуса основного и дополнительного жилья",
+          "badge": "3 дня / 1 месяц",
+          "description": "Если вы переезжаете в пределах Австрии, новый адрес обычно нужно зарегистрировать в течение трёх дней. Если вы только меняете статус между основным и дополнительным местом жительства, сроки могут отличаться.",
+          "warning": "Важно: новый адрес обычно нужно зарегистрировать за 3 дня. При смене основного и дополнительного жилья может иметь значение срок 1 месяц.",
+          "steps": [
+            {
+              "title": "Уточните свой случай",
+              "desc": "Сначала проверьте, действительно ли вы переезжаете или только меняете статус уже существующего адреса."
+            },
+            {
+              "title": "Выберите онлайн-сервис или Meldezettel",
+              "desc": "Многие изменения можно сделать онлайн. В противном случае снова понадобится Meldezettel."
+            },
+            {
+              "title": "Зарегистрируйте новый адрес",
+              "desc": "Сообщите новый адрес в компетентный орган или через официальный онлайн-сервис."
+            },
+            {
+              "title": "Обновите данные в других местах",
+              "desc": "После этого обновите адрес также в банке, страховой, у работодателя и в других местах."
+            }
+          ],
+          "docs": [
+            "Meldezettel с новым адресом (если не онлайн)",
+            "Загранпаспорт или удостоверение личности",
+            "Подпись нового владельца жилья"
+          ],
+          "links": [
+            {
+              "label": "Изменение места жительства - официальный обзор",
+              "url": "https://www.oesterreich.gv.at/landingpages/meldewesen.html/"
+            },
+            {
+              "label": "Контрольный список после переезда",
+              "url": "https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/umzug/3/Seite.180520/"
+            }
+          ]
         },
-        {
-          "title": "Änderungen im Alltag nachziehen",
-          "desc": "Denk danach auch an Bank, Versicherung, Arbeitgeber und andere Stellen.",
-          "titleEn": "Update other places",
-          "descEn": "Afterwards, also update your bank, insurance, employer, and other institutions."
+        "tr": {
+          "label": "Adres değişikliği / yeniden kayıt",
+          "labelShort": "Adres değişikliği",
+          "sub": "Taşınma veya ana ve yan ikamet statüsü değişikliği için",
+          "badge": "3 gün / 1 ay",
+          "description": "Avusturya içinde taşınırsanız, yeni adresinizi genelde üç gün içinde bildirmeniz gerekir. Sadece ana ve yan ikamet statüsünü değiştiriyorsanız süreler farklı olabilir.",
+          "warning": "Önemli: Yeni adres genelde 3 gün içinde bildirilmelidir. Ana ve yan ikamet değişiminde 1 aylık süre de geçerli olabilir.",
+          "steps": [
+            {
+              "title": "Durumu netleştir",
+              "desc": "Önce gerçekten taşınıp taşınmadığınızı ya da sadece mevcut adres statüsünü değiştirip değiştirmediğinizi kontrol edin."
+            },
+            {
+              "title": "Çevrim içi hizmet ya da Meldezettel seç",
+              "desc": "Birçok değişiklik çevrim içi yapılabilir. Aksi halde yeniden Meldezettel gerekir."
+            },
+            {
+              "title": "Yeni adresi bildir",
+              "desc": "Yeni adresi yetkili makama ya da resmi çevrim içi hizmet üzerinden bildirin."
+            },
+            {
+              "title": "Diğer yerlerde de adresini güncelle",
+              "desc": "Sonrasında bankada, sigortada, işverende ve diğer yerlerde de adresinizi güncelleyin."
+            }
+          ],
+          "docs": [
+            "Yeni adresli Meldezettel (çevrim içi değilse)",
+            "Pasaport veya kimlik kartı",
+            "Yeni konut sağlayıcısının imzası"
+          ],
+          "links": [
+            {
+              "label": "İkamet değişikliği - resmi genel bakış",
+              "url": "https://www.oesterreich.gv.at/landingpages/meldewesen.html/"
+            },
+            {
+              "label": "Taşınma sonrası kontrol listesi",
+              "url": "https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/umzug/3/Seite.180520/"
+            }
+          ]
+        },
+        "uk": {
+          "label": "Зміна адреси / перереєстрація",
+          "labelShort": "Зміна адреси",
+          "sub": "Для переїзду або зміни статусу основного і додаткового житла",
+          "badge": "3 дні / 1 місяць",
+          "description": "Якщо ви переїжджаєте в межах Австрії, нову адресу зазвичай потрібно зареєструвати протягом трьох днів. Якщо ви лише змінюєте статус між основним і додатковим місцем проживання, строки можуть відрізнятися.",
+          "warning": "Важливо: нову адресу зазвичай потрібно зареєструвати за 3 дні. При зміні основного й додаткового житла може бути важливим строк 1 місяць.",
+          "steps": [
+            {
+              "title": "Уточніть свій випадок",
+              "desc": "Спочатку перевірте, чи ви справді переїжджаєте, чи лише змінюєте статус вже наявної адреси."
+            },
+            {
+              "title": "Оберіть онлайн-сервіс або Meldezettel",
+              "desc": "Багато змін можна зробити онлайн. Інакше знову знадобиться Meldezettel."
+            },
+            {
+              "title": "Зареєструйте нову адресу",
+              "desc": "Повідомте нову адресу компетентному органу або через офіційний онлайн-сервіс."
+            },
+            {
+              "title": "Оновіть дані в інших місцях",
+              "desc": "Після цього оновіть адресу також у банку, страховій, у роботодавця та в інших місцях."
+            }
+          ],
+          "docs": [
+            "Meldezettel з новою адресою (якщо не онлайн)",
+            "Закордонний паспорт або посвідчення особи",
+            "Підпис нового власника житла"
+          ],
+          "links": [
+            {
+              "label": "Зміна місця проживання - офіційний огляд",
+              "url": "https://www.oesterreich.gv.at/landingpages/meldewesen.html/"
+            },
+            {
+              "label": "Контрольний список після переїзду",
+              "url": "https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/umzug/3/Seite.180520/"
+            }
+          ]
+        },
+        "ar": {
+          "label": "تغيير العنوان / إعادة التسجيل",
+          "labelShort": "تغيير العنوان",
+          "sub": "عند الانتقال أو تغيير حالة السكن الرئيسي والثانوي",
+          "badge": "3 أيام / شهر",
+          "description": "إذا انتقلت داخل النمسا، فعادةً يجب تسجيل العنوان الجديد خلال ثلاثة أيام. وإذا كنت تغيّر فقط حالة السكن بين رئيسي وثانوي فقد تختلف المهل حسب الحالة.",
+          "warning": "مهم: عادةً يجب تسجيل العنوان الجديد خلال 3 أيام. وعند تغيير السكن الرئيسي والثانوي قد تكون مهلة الشهر مهمة.",
+          "steps": [
+            {
+              "title": "حدّد الحالة بدقة",
+              "desc": "تحقق أولًا مما إذا كنت تنتقل فعلًا أو تغيّر فقط حالة عنوان موجود."
+            },
+            {
+              "title": "اختر الخدمة الإلكترونية أو Meldezettel",
+              "desc": "يمكن إنجاز كثير من التغييرات عبر الإنترنت. وإلا فستحتاج إلى Meldezettel مرة أخرى."
+            },
+            {
+              "title": "سجّل العنوان الجديد",
+              "desc": "أبلغ العنوان الجديد إلى الجهة المختصة أو عبر الخدمة الرسمية الإلكترونية."
+            },
+            {
+              "title": "حدّث العنوان في الجهات الأخرى",
+              "desc": "بعد ذلك حدّث العنوان أيضًا لدى البنك والتأمين وصاحب العمل والجهات الأخرى."
+            }
+          ],
+          "docs": [
+            "نموذج Meldezettel بالعنوان الجديد (إذا لم يكن عبر الإنترنت)",
+            "جواز السفر أو بطاقة الهوية",
+            "توقيع صاحب السكن الجديد"
+          ],
+          "links": [
+            {
+              "label": "تغيير محل السكن - نظرة عامة رسمية",
+              "url": "https://www.oesterreich.gv.at/landingpages/meldewesen.html/"
+            },
+            {
+              "label": "قائمة التحقق بعد الانتقال",
+              "url": "https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/umzug/3/Seite.180520/"
+            }
+          ]
         }
-      ],
-      "docs": [
-        "Meldezettel mit neuer Adresse (wenn du nicht online meldest)",
-        "Reisepass oder Personalausweis",
-        "Unterschrift des neuen Unterkunftgebers"
-      ],
-      "docsEn": [
-        "Registration form with the new address (if you do not register online)",
-        "Passport or ID card",
-        "Signature of the new accommodation provider"
-      ],
-      "links": [
-        {
-          "label": "Wohnsitz ändern - offizieller Überblick",
-          "url": "https://www.oesterreich.gv.at/landingpages/meldewesen.html/"
-        },
-        {
-          "label": "Nach dem Umzug - Checkliste",
-          "url": "https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/umzug/3/Seite.180520/"
-        }
-      ]
+      }
     },
     {
       "id": "family",
       "icon": "users",
       "iconColor": "#15803D",
       "iconBg": "#DCFCE7",
-      "label": "Familienbeihilfe",
-      "labelShort": "Familienbeihilfe",
-      "labelEn": "Family Allowance",
-      "labelShortEn": "Family Allowance",
-      "sub": "Unterstützung für Kinder beantragen",
-      "subEn": "Apply for support for children",
-      "badge": "FinanzOnline",
-      "badgeEn": "FinanzOnline",
       "urgency": "info",
-      "description": "Hier bekommst du einen Überblick, wie du Familienbeihilfe beantragen kannst und welche Unterlagen oft gebraucht werden. Der Antrag läuft über das Finanzamt Österreich und kann auch online über FinanzOnline gestellt werden.",
-      "descriptionEn": "This procedure gives you an overview of how to apply for family allowance and which documents are commonly needed. The application is handled by Finanzamt Österreich and can also be submitted via FinanzOnline.",
-      "warning": "Gut zu wissen: Rückwirkend wird Familienbeihilfe grundsätzlich nur für bis zu fünf Jahre ab dem Monat der Antragstellung gewährt.",
-      "warningEn": "Good to know: Family allowance is generally granted retroactively for up to five years from the month of application.",
-      "steps": [
-        {
-          "title": "Anspruch prüfen",
-          "desc": "Schau zuerst nach, ob für dein Kind grundsätzlich Anspruch auf Familienbeihilfe besteht.",
-          "titleEn": "Check eligibility",
-          "descEn": "First check whether your child generally qualifies for family allowance."
+      "translations": {
+        "de": {
+          "label": "Familienbeihilfe",
+          "labelShort": "Familienbeihilfe",
+          "sub": "Unterstützung für Kinder beantragen",
+          "badge": "FinanzOnline",
+          "description": "Hier bekommst du einen Überblick, wie du Familienbeihilfe beantragen kannst und welche Unterlagen oft gebraucht werden. Der Antrag läuft über das Finanzamt Österreich und kann auch online über FinanzOnline gestellt werden.",
+          "warning": "Gut zu wissen: Rückwirkend wird Familienbeihilfe grundsätzlich nur für bis zu fünf Jahre ab dem Monat der Antragstellung gewährt.",
+          "steps": [
+            {
+              "title": "Anspruch prüfen",
+              "desc": "Schau zuerst nach, ob für dein Kind grundsätzlich Anspruch auf Familienbeihilfe besteht."
+            },
+            {
+              "title": "Antrag vorbereiten",
+              "desc": "Für den Antrag wird aktuell das Formular Beih100 angeboten oder du nutzt FinanzOnline."
+            },
+            {
+              "title": "Unterlagen sammeln",
+              "desc": "Lege die wichtigsten Unterlagen bereit, damit der Antrag vollständig ist."
+            },
+            {
+              "title": "Antrag einreichen",
+              "desc": "Reich den Antrag beim Finanzamt Österreich oder online über FinanzOnline ein."
+            }
+          ],
+          "docs": [
+            "Antragsformular Beih100 oder Zugang zu FinanzOnline",
+            "Geburtsurkunde des Kindes",
+            "Nachweise zum Wohnsitz",
+            "Je nach Fall weitere Unterlagen"
+          ],
+          "links": [
+            {
+              "label": "Familienbeihilfe - offizieller Überblick",
+              "url": "https://www.oesterreich.gv.at/themen/familie_und_partnerschaft/familienbeihilfe.html"
+            },
+            {
+              "label": "Antrag Beih100",
+              "url": "https://www.oesterreich.gv.at/en/linkresolution/form/146"
+            },
+            {
+              "label": "FinanzOnline",
+              "url": "https://finanzonline.bmf.gv.at"
+            }
+          ]
         },
-        {
-          "title": "Antrag vorbereiten",
-          "desc": "Für den Antrag wird aktuell das Formular Beih100 angeboten oder du nutzt FinanzOnline.",
-          "titleEn": "Prepare the application",
-          "descEn": "The current application is offered via form Beih100 or through FinanzOnline."
+        "en": {
+          "label": "Family Allowance",
+          "labelShort": "Family Allowance",
+          "sub": "Apply for support for children",
+          "badge": "FinanzOnline",
+          "description": "This procedure gives you an overview of how to apply for family allowance and which documents are commonly needed. The application is handled by Finanzamt Österreich and can also be submitted via FinanzOnline.",
+          "warning": "Good to know: Family allowance is generally granted retroactively for up to five years from the month of application.",
+          "steps": [
+            {
+              "title": "Check eligibility",
+              "desc": "First check whether your child generally qualifies for family allowance."
+            },
+            {
+              "title": "Prepare the application",
+              "desc": "The current application is offered via form Beih100 or through FinanzOnline."
+            },
+            {
+              "title": "Gather documents",
+              "desc": "Prepare the key documents so that the application is complete."
+            },
+            {
+              "title": "Submit the application",
+              "desc": "Submit the application to Finanzamt Österreich or online via FinanzOnline."
+            }
+          ],
+          "docs": [
+            "Application form Beih100 or access to FinanzOnline",
+            "Child's birth certificate",
+            "Proof of residence",
+            "Additional documents depending on the case"
+          ],
+          "links": [
+            {
+              "label": "Familienbeihilfe - offizieller Überblick",
+              "url": "https://www.oesterreich.gv.at/themen/familie_und_partnerschaft/familienbeihilfe.html"
+            },
+            {
+              "label": "Antrag Beih100",
+              "url": "https://www.oesterreich.gv.at/en/linkresolution/form/146"
+            },
+            {
+              "label": "FinanzOnline",
+              "url": "https://finanzonline.bmf.gv.at"
+            }
+          ]
         },
-        {
-          "title": "Unterlagen sammeln",
-          "desc": "Lege die wichtigsten Unterlagen bereit, damit der Antrag vollständig ist.",
-          "titleEn": "Gather documents",
-          "descEn": "Prepare the key documents so that the application is complete."
+        "ru": {
+          "label": "Семейное пособие",
+          "labelShort": "Семейное пособие",
+          "sub": "Подать заявление на поддержку для детей",
+          "badge": "FinanzOnline",
+          "description": "Здесь вы получите обзор того, как подать заявление на семейное пособие и какие документы часто требуются. Заявление подаётся в Finanzamt Österreich и может быть подано онлайн через FinanzOnline.",
+          "warning": "Полезно знать: семейное пособие обычно может быть назначено задним числом максимум за пять лет с месяца подачи заявления.",
+          "steps": [
+            {
+              "title": "Проверьте право на получение",
+              "desc": "Сначала проверьте, есть ли в принципе право на семейное пособие для вашего ребёнка."
+            },
+            {
+              "title": "Подготовьте заявление",
+              "desc": "Сейчас заявление обычно подаётся через форму Beih100 или через FinanzOnline."
+            },
+            {
+              "title": "Соберите документы",
+              "desc": "Подготовьте основные документы, чтобы заявление было полным."
+            },
+            {
+              "title": "Подайте заявление",
+              "desc": "Подайте заявление в Finanzamt Österreich или онлайн через FinanzOnline."
+            }
+          ],
+          "docs": [
+            "Форма Beih100 или доступ к FinanzOnline",
+            "Свидетельство о рождении ребёнка",
+            "Подтверждение места жительства",
+            "При необходимости дополнительные документы"
+          ],
+          "links": [
+            {
+              "label": "Семейное пособие - официальный обзор",
+              "url": "https://www.oesterreich.gv.at/themen/familie_und_partnerschaft/familienbeihilfe.html"
+            },
+            {
+              "label": "Заявление Beih100",
+              "url": "https://www.oesterreich.gv.at/en/linkresolution/form/146"
+            },
+            {
+              "label": "FinanzOnline",
+              "url": "https://finanzonline.bmf.gv.at"
+            }
+          ]
         },
-        {
-          "title": "Antrag einreichen",
-          "desc": "Reich den Antrag beim Finanzamt Österreich oder online über FinanzOnline ein.",
-          "titleEn": "Submit the application",
-          "descEn": "Submit the application to Finanzamt Österreich or online via FinanzOnline."
+        "tr": {
+          "label": "Aile yardımı",
+          "labelShort": "Aile yardımı",
+          "sub": "Çocuklar için destek başvurusu",
+          "badge": "FinanzOnline",
+          "description": "Burada aile yardımı başvurusunun nasıl yapılacağı ve hangi belgelerin sıkça gerektiği konusunda genel bir bilgi bulursunuz. Başvuru Finanzamt Österreich üzerinden yapılır ve FinanzOnline ile çevrim içi de gönderilebilir.",
+          "warning": "Bilmekte fayda var: Aile yardımı başvurusu kural olarak yalnızca başvuru ayından geriye dönük en fazla beş yıl için verilir.",
+          "steps": [
+            {
+              "title": "Uygunluğu kontrol et",
+              "desc": "Önce çocuğunuz için aile yardımı hakkı olup olmadığını kontrol edin."
+            },
+            {
+              "title": "Başvuruyu hazırla",
+              "desc": "Başvuru şu anda Beih100 formu ile ya da FinanzOnline üzerinden yapılır."
+            },
+            {
+              "title": "Belgeleri topla",
+              "desc": "Başvurunun eksiksiz olması için temel belgeleri hazırlayın."
+            },
+            {
+              "title": "Başvuruyu gönder",
+              "desc": "Başvuruyu Finanzamt Österreich’e ya da çevrim içi olarak FinanzOnline üzerinden gönderin."
+            }
+          ],
+          "docs": [
+            "Beih100 formu veya FinanzOnline erişimi",
+            "Çocuğun doğum belgesi",
+            "İkamet kanıtı",
+            "Gerekirse ek belgeler"
+          ],
+          "links": [
+            {
+              "label": "Aile yardımı - resmi genel bakış",
+              "url": "https://www.oesterreich.gv.at/themen/familie_und_partnerschaft/familienbeihilfe.html"
+            },
+            {
+              "label": "Beih100 başvurusu",
+              "url": "https://www.oesterreich.gv.at/en/linkresolution/form/146"
+            },
+            {
+              "label": "FinanzOnline",
+              "url": "https://finanzonline.bmf.gv.at"
+            }
+          ]
+        },
+        "uk": {
+          "label": "Сімейна допомога",
+          "labelShort": "Сімейна допомога",
+          "sub": "Подати заяву на підтримку для дітей",
+          "badge": "FinanzOnline",
+          "description": "Тут ви знайдете огляд того, як подати заяву на сімейну допомогу та які документи часто потрібні. Заява подається до Finanzamt Österreich і може бути подана онлайн через FinanzOnline.",
+          "warning": "Корисно знати: сімейна допомога загалом може бути надана заднім числом максимум за п’ять років від місяця подання заяви.",
+          "steps": [
+            {
+              "title": "Перевірте право на отримання",
+              "desc": "Спочатку перевірте, чи є в принципі право на сімейну допомогу для вашої дитини."
+            },
+            {
+              "title": "Підготуйте заяву",
+              "desc": "Наразі заява подається через форму Beih100 або через FinanzOnline."
+            },
+            {
+              "title": "Зберіть документи",
+              "desc": "Підготуйте основні документи, щоб заява була повною."
+            },
+            {
+              "title": "Подайте заяву",
+              "desc": "Подайте заяву до Finanzamt Österreich або онлайн через FinanzOnline."
+            }
+          ],
+          "docs": [
+            "Форма Beih100 або доступ до FinanzOnline",
+            "Свідоцтво про народження дитини",
+            "Підтвердження місця проживання",
+            "За потреби додаткові документи"
+          ],
+          "links": [
+            {
+              "label": "Сімейна допомога - офіційний огляд",
+              "url": "https://www.oesterreich.gv.at/themen/familie_und_partnerschaft/familienbeihilfe.html"
+            },
+            {
+              "label": "Заява Beih100",
+              "url": "https://www.oesterreich.gv.at/en/linkresolution/form/146"
+            },
+            {
+              "label": "FinanzOnline",
+              "url": "https://finanzonline.bmf.gv.at"
+            }
+          ]
+        },
+        "ar": {
+          "label": "إعانة الأسرة",
+          "labelShort": "إعانة الأسرة",
+          "sub": "التقديم على دعم للأطفال",
+          "badge": "FinanzOnline",
+          "description": "هنا تحصل على نظرة عامة حول كيفية التقديم على إعانة الأسرة وما هي الوثائق المطلوبة غالبًا. يتم تقديم الطلب إلى Finanzamt Österreich ويمكن تقديمه أيضًا عبر الإنترنت من خلال FinanzOnline.",
+          "warning": "من المفيد معرفته: تُمنح إعانة الأسرة عادةً بأثر رجعي لمدة لا تزيد على خمس سنوات من شهر تقديم الطلب.",
+          "steps": [
+            {
+              "title": "تحقق من الاستحقاق",
+              "desc": "تحقق أولًا مما إذا كان يوجد حق مبدئي في إعانة الأسرة لطفلك."
+            },
+            {
+              "title": "حضّر الطلب",
+              "desc": "يتم تقديم الطلب حاليًا عادةً عبر نموذج Beih100 أو عبر FinanzOnline."
+            },
+            {
+              "title": "اجمع المستندات",
+              "desc": "حضّر المستندات الأساسية حتى يكون الطلب كاملًا."
+            },
+            {
+              "title": "قدّم الطلب",
+              "desc": "قدّم الطلب إلى Finanzamt Österreich أو عبر الإنترنت من خلال FinanzOnline."
+            }
+          ],
+          "docs": [
+            "نموذج Beih100 أو إمكانية الوصول إلى FinanzOnline",
+            "شهادة ميلاد الطفل",
+            "إثبات محل السكن",
+            "مستندات إضافية عند الحاجة"
+          ],
+          "links": [
+            {
+              "label": "إعانة الأسرة - نظرة عامة رسمية",
+              "url": "https://www.oesterreich.gv.at/themen/familie_und_partnerschaft/familienbeihilfe.html"
+            },
+            {
+              "label": "طلب Beih100",
+              "url": "https://www.oesterreich.gv.at/en/linkresolution/form/146"
+            },
+            {
+              "label": "FinanzOnline",
+              "url": "https://finanzonline.bmf.gv.at"
+            }
+          ]
         }
-      ],
-      "docs": [
-        "Antragsformular Beih100 oder Zugang zu FinanzOnline",
-        "Geburtsurkunde des Kindes",
-        "Nachweise zum Wohnsitz",
-        "Je nach Fall weitere Unterlagen"
-      ],
-      "docsEn": [
-        "Application form Beih100 or access to FinanzOnline",
-        "Child's birth certificate",
-        "Proof of residence",
-        "Additional documents depending on the case"
-      ],
-      "links": [
-        {
-          "label": "Familienbeihilfe - offizieller Überblick",
-          "url": "https://www.oesterreich.gv.at/themen/familie_und_partnerschaft/familienbeihilfe.html"
-        },
-        {
-          "label": "Antrag Beih100",
-          "url": "https://www.oesterreich.gv.at/en/linkresolution/form/146"
-        },
-        {
-          "label": "FinanzOnline",
-          "url": "https://finanzonline.bmf.gv.at"
-        }
-      ]
+      }
     },
     {
       "id": "tax",
       "icon": "tax",
       "iconColor": "#B45309",
       "iconBg": "#FEF3C7",
-      "label": "Arbeitnehmerveranlagung / Steuerausgleich",
-      "labelShort": "Steuerausgleich",
-      "labelEn": "Employee Tax Assessment",
-      "labelShortEn": "Tax Assessment",
-      "sub": "Zu viel gezahlte Lohnsteuer zurückholen",
-      "subEn": "Claim overpaid wage tax back",
-      "badge": "5 Jahre",
-      "badgeEn": "5 Years",
       "urgency": "info",
-      "description": "Hier geht es um die Arbeitnehmerveranlagung, oft einfach Steuerausgleich genannt. Damit kannst du zu viel gezahlte Lohnsteuer zurückholen und typische Ausgaben in der Veranlagung berücksichtigen.",
-      "descriptionEn": "This procedure covers the employee tax assessment, often called tax equalisation. It can be used to reclaim overpaid wage tax and take typical deductible expenses into account.",
-      "warning": "Wichtig: Für die freiwillige Arbeitnehmerveranlagung hast du grundsätzlich fünf Jahre Zeit. Bei einer verpflichtenden Veranlagung gelten kürzere Fristen.",
-      "warningEn": "Important: You generally have five years for a voluntary employee tax assessment. Shorter deadlines apply in mandatory cases.",
-      "steps": [
-        {
-          "title": "Prüfen, ob Arbeitnehmerveranlagung passt",
-          "desc": "Wenn du lohnsteuerpflichtig bist, ist meistens die Arbeitnehmerveranlagung und nicht die allgemeine Einkommensteuererklärung das richtige Verfahren.",
-          "titleEn": "Check whether employee tax assessment is the right procedure",
-          "descEn": "If you pay wage tax, the employee tax assessment is usually the correct procedure rather than the general income tax return."
+      "translations": {
+        "de": {
+          "label": "Arbeitnehmerveranlagung / Steuerausgleich",
+          "labelShort": "Steuerausgleich",
+          "sub": "Zu viel gezahlte Lohnsteuer zurückholen",
+          "badge": "5 Jahre",
+          "description": "Hier geht es um die Arbeitnehmerveranlagung, oft einfach Steuerausgleich genannt. Damit kannst du zu viel gezahlte Lohnsteuer zurückholen und typische Ausgaben in der Veranlagung berücksichtigen.",
+          "warning": "Wichtig: Für die freiwillige Arbeitnehmerveranlagung hast du grundsätzlich fünf Jahre Zeit. Bei einer verpflichtenden Veranlagung gelten kürzere Fristen.",
+          "steps": [
+            {
+              "title": "Prüfen, ob Arbeitnehmerveranlagung passt",
+              "desc": "Wenn du lohnsteuerpflichtig bist, ist meistens die Arbeitnehmerveranlagung und nicht die allgemeine Einkommensteuererklärung das richtige Verfahren."
+            },
+            {
+              "title": "FinanzOnline nutzen oder Formular L1 vorbereiten",
+              "desc": "Am einfachsten geht es über FinanzOnline. Alternativ kannst du das Formular L1 verwenden."
+            },
+            {
+              "title": "Unterlagen und Belege sammeln",
+              "desc": "Halte Belege für Werbungskosten, Sonderausgaben oder außergewöhnliche Belastungen bereit."
+            },
+            {
+              "title": "Absenden und Bescheid abwarten",
+              "desc": "Reich alles ein und warte danach auf den Steuerbescheid."
+            }
+          ],
+          "docs": [
+            "Zugang zu FinanzOnline oder Formular L1",
+            "Belege für Werbungskosten",
+            "Belege für Sonderausgaben oder außergewöhnliche Belastungen",
+            "IBAN für eine mögliche Gutschrift"
+          ],
+          "links": [
+            {
+              "label": "Arbeitnehmerveranlagung - offizieller Überblick",
+              "url": "https://eausweise.oesterreich.gv.at/themen/arbeit_beruf_und_pension/arbeitnehmerveranlagung/Seite.340000.html"
+            },
+            {
+              "label": "Automatischer Steuerausgleich",
+              "url": "https://www.oesterreich.gv.at/themen/arbeit_beruf_und_pension/arbeitnehmerveranlagung/Seite.340002.html"
+            },
+            {
+              "label": "FinanzOnline",
+              "url": "https://finanzonline.bmf.gv.at"
+            },
+            {
+              "label": "Formular L1 – offizieller Formularservice",
+              "url": "https://www.oesterreich.gv.at/de/formsearch/form/47"
+            },
+            {
+              "label": "Ausfüllhilfe L2 – PDF",
+              "url": "https://www.oesterreich.gv.at/de/formsearch/form/1010"
+            }
+          ]
         },
-        {
-          "title": "FinanzOnline nutzen oder Formular L1 vorbereiten",
-          "desc": "Am einfachsten geht es über FinanzOnline. Alternativ kannst du das Formular L1 verwenden.",
-          "titleEn": "Use FinanzOnline or prepare form L1",
-          "descEn": "The easiest way is through FinanzOnline. Alternatively, you can use form L1."
+        "en": {
+          "label": "Employee Tax Assessment",
+          "labelShort": "Tax Assessment",
+          "sub": "Claim overpaid wage tax back",
+          "badge": "5 Years",
+          "description": "This procedure covers the employee tax assessment, often called tax equalisation. It can be used to reclaim overpaid wage tax and take typical deductible expenses into account.",
+          "warning": "Important: You generally have five years for a voluntary employee tax assessment. Shorter deadlines apply in mandatory cases.",
+          "steps": [
+            {
+              "title": "Check whether employee tax assessment is the right procedure",
+              "desc": "If you pay wage tax, the employee tax assessment is usually the correct procedure rather than the general income tax return."
+            },
+            {
+              "title": "Use FinanzOnline or prepare form L1",
+              "desc": "The easiest way is through FinanzOnline. Alternatively, you can use form L1."
+            },
+            {
+              "title": "Gather supporting documents",
+              "desc": "Keep receipts for deductible expenses, special expenses, or extraordinary burdens ready."
+            },
+            {
+              "title": "Submit and wait for the notice",
+              "desc": "Submit everything and then wait for the tax notice."
+            }
+          ],
+          "docs": [
+            "Access to FinanzOnline or form L1",
+            "Receipts for deductible work-related expenses",
+            "Receipts for special expenses or extraordinary burdens",
+            "IBAN for a possible refund"
+          ],
+          "links": [
+            {
+              "label": "Arbeitnehmerveranlagung - offizieller Überblick",
+              "url": "https://eausweise.oesterreich.gv.at/themen/arbeit_beruf_und_pension/arbeitnehmerveranlagung/Seite.340000.html"
+            },
+            {
+              "label": "Automatischer Steuerausgleich",
+              "url": "https://www.oesterreich.gv.at/themen/arbeit_beruf_und_pension/arbeitnehmerveranlagung/Seite.340002.html"
+            },
+            {
+              "label": "FinanzOnline",
+              "url": "https://finanzonline.bmf.gv.at"
+            },
+            {
+              "label": "Formular L1 – offizieller Formularservice",
+              "url": "https://www.oesterreich.gv.at/de/formsearch/form/47"
+            },
+            {
+              "label": "Ausfüllhilfe L2 – PDF",
+              "url": "https://www.oesterreich.gv.at/de/formsearch/form/1010"
+            }
+          ]
         },
-        {
-          "title": "Unterlagen und Belege sammeln",
-          "desc": "Halte Belege für Werbungskosten, Sonderausgaben oder außergewöhnliche Belastungen bereit.",
-          "titleEn": "Gather supporting documents",
-          "descEn": "Keep receipts for deductible expenses, special expenses, or extraordinary burdens ready."
+        "ru": {
+          "label": "Возврат налога / Arbeitnehmerveranlagung",
+          "labelShort": "Возврат налога",
+          "sub": "Вернуть излишне уплаченный налог на зарплату",
+          "badge": "5 лет",
+          "description": "Речь идёт о Arbeitnehmerveranlagung, которую часто называют просто возвратом налога. С её помощью можно вернуть слишком большую удержанную сумму налога на зарплату и учесть типичные вычитаемые расходы.",
+          "warning": "Важно: для добровольной Arbeitnehmerveranlagung обычно есть пять лет. При обязательной подаче действуют более короткие сроки.",
+          "steps": [
+            {
+              "title": "Проверьте, подходит ли Arbeitnehmerveranlagung",
+              "desc": "Если вы платите налог на зарплату, чаще всего правильной процедурой будет Arbeitnehmerveranlagung, а не общая налоговая декларация."
+            },
+            {
+              "title": "Используйте FinanzOnline или подготовьте форму L1",
+              "desc": "Проще всего воспользоваться FinanzOnline. В качестве альтернативы можно использовать форму L1."
+            },
+            {
+              "title": "Соберите подтверждения и квитанции",
+              "desc": "Подготовьте квитанции по профессиональным расходам, специальным расходам и чрезвычайным нагрузкам."
+            },
+            {
+              "title": "Отправьте и дождитесь решения",
+              "desc": "Подайте всё и затем дождитесь налогового решения."
+            }
+          ],
+          "docs": [
+            "Доступ к FinanzOnline или форма L1",
+            "Квитанции по профессиональным расходам",
+            "Квитанции по специальным расходам или чрезвычайным нагрузкам",
+            "IBAN для возможного возврата"
+          ],
+          "links": [
+            {
+              "label": "Arbeitnehmerveranlagung - официальный обзор",
+              "url": "https://eausweise.oesterreich.gv.at/themen/arbeit_beruf_und_pension/arbeitnehmerveranlagung/Seite.340000.html"
+            },
+            {
+              "label": "Автоматический возврат налога",
+              "url": "https://www.oesterreich.gv.at/themen/arbeit_beruf_und_pension/arbeitnehmerveranlagung/Seite.340002.html"
+            },
+            {
+              "label": "FinanzOnline",
+              "url": "https://finanzonline.bmf.gv.at"
+            },
+            {
+              "label": "Форма L1 - официальный сервис форм",
+              "url": "https://www.oesterreich.gv.at/de/formsearch/form/47"
+            },
+            {
+              "label": "Инструкция L2 - PDF",
+              "url": "https://www.oesterreich.gv.at/de/formsearch/form/1010"
+            }
+          ]
         },
-        {
-          "title": "Absenden und Bescheid abwarten",
-          "desc": "Reich alles ein und warte danach auf den Steuerbescheid.",
-          "titleEn": "Submit and wait for the notice",
-          "descEn": "Submit everything and then wait for the tax notice."
+        "tr": {
+          "label": "Vergi iadesi / Arbeitnehmerveranlagung",
+          "labelShort": "Vergi iadesi",
+          "sub": "Fazla ödenen ücret vergisini geri alma",
+          "badge": "5 yıl",
+          "description": "Burada Arbeitnehmerveranlagung, yani yaygın adıyla vergi iadesi anlatılır. Bununla fazla kesilen ücret vergisini geri alabilir ve tipik indirilebilir giderleri beyan edebilirsiniz.",
+          "warning": "Önemli: Gönüllü Arbeitnehmerveranlagung için genelde beş yıl süreniz vardır. Zorunlu beyan durumlarında daha kısa süreler geçerlidir.",
+          "steps": [
+            {
+              "title": "Arbeitnehmerveranlagung’in uygun olup olmadığını kontrol et",
+              "desc": "Ücret vergisine tabiyseniz, çoğu durumda doğru işlem genel gelir vergisi beyannamesi değil Arbeitnehmerveranlagung olur."
+            },
+            {
+              "title": "FinanzOnline kullan ya da L1 formunu hazırla",
+              "desc": "En kolay yol FinanzOnline kullanmaktır. Alternatif olarak L1 formu kullanılabilir."
+            },
+            {
+              "title": "Kanıtları ve belgeleri topla",
+              "desc": "Mesleki giderler, özel giderler ve olağanüstü yükler için belgeleri hazır tutun."
+            },
+            {
+              "title": "Gönder ve kararı bekle",
+              "desc": "Her şeyi gönderin ve ardından vergi kararını bekleyin."
+            }
+          ],
+          "docs": [
+            "FinanzOnline erişimi veya L1 formu",
+            "Mesleki giderler için belgeler",
+            "Özel giderler veya olağanüstü yükler için belgeler",
+            "Olası iade için IBAN"
+          ],
+          "links": [
+            {
+              "label": "Arbeitnehmerveranlagung - resmi genel bakış",
+              "url": "https://eausweise.oesterreich.gv.at/themen/arbeit_beruf_und_pension/arbeitnehmerveranlagung/Seite.340000.html"
+            },
+            {
+              "label": "Otomatik vergi iadesi",
+              "url": "https://www.oesterreich.gv.at/themen/arbeit_beruf_und_pension/arbeitnehmerveranlagung/Seite.340002.html"
+            },
+            {
+              "label": "FinanzOnline",
+              "url": "https://finanzonline.bmf.gv.at"
+            },
+            {
+              "label": "L1 formu - resmi form hizmeti",
+              "url": "https://www.oesterreich.gv.at/de/formsearch/form/47"
+            },
+            {
+              "label": "L2 doldurma yardımı - PDF",
+              "url": "https://www.oesterreich.gv.at/de/formsearch/form/1010"
+            }
+          ]
+        },
+        "uk": {
+          "label": "Повернення податку / Arbeitnehmerveranlagung",
+          "labelShort": "Повернення податку",
+          "sub": "Повернути надмірно сплачений податок із зарплати",
+          "badge": "5 років",
+          "description": "Йдеться про Arbeitnehmerveranlagung, яку часто називають просто поверненням податку. Вона дає змогу повернути надмірно утриманий податок із зарплати та врахувати типові витрати, що віднімаються.",
+          "warning": "Важливо: для добровільної Arbeitnehmerveranlagung зазвичай є п’ять років. Для обов’язкової подачі діють коротші строки.",
+          "steps": [
+            {
+              "title": "Перевірте, чи підходить Arbeitnehmerveranlagung",
+              "desc": "Якщо ви сплачуєте податок із зарплати, у більшості випадків правильною процедурою буде Arbeitnehmerveranlagung, а не загальна податкова декларація."
+            },
+            {
+              "title": "Скористайтеся FinanzOnline або підготуйте форму L1",
+              "desc": "Найпростіше скористатися FinanzOnline. Як альтернатива, можна використовувати форму L1."
+            },
+            {
+              "title": "Зберіть підтвердження та квитанції",
+              "desc": "Підготуйте квитанції щодо професійних витрат, спеціальних витрат і надзвичайних навантажень."
+            },
+            {
+              "title": "Подайте й дочекайтеся рішення",
+              "desc": "Подайте все та дочекайтеся податкового рішення."
+            }
+          ],
+          "docs": [
+            "Доступ до FinanzOnline або форма L1",
+            "Квитанції про професійні витрати",
+            "Квитанції про спеціальні витрати або надзвичайні навантаження",
+            "IBAN для можливого повернення"
+          ],
+          "links": [
+            {
+              "label": "Arbeitnehmerveranlagung - офіційний огляд",
+              "url": "https://eausweise.oesterreich.gv.at/themen/arbeit_beruf_und_pension/arbeitnehmerveranlagung/Seite.340000.html"
+            },
+            {
+              "label": "Автоматичне повернення податку",
+              "url": "https://www.oesterreich.gv.at/themen/arbeit_beruf_und_pension/arbeitnehmerveranlagung/Seite.340002.html"
+            },
+            {
+              "label": "FinanzOnline",
+              "url": "https://finanzonline.bmf.gv.at"
+            },
+            {
+              "label": "Форма L1 - офіційний сервіс форм",
+              "url": "https://www.oesterreich.gv.at/de/formsearch/form/47"
+            },
+            {
+              "label": "Допомога із заповнення L2 - PDF",
+              "url": "https://www.oesterreich.gv.at/de/formsearch/form/1010"
+            }
+          ]
+        },
+        "ar": {
+          "label": "استرداد الضريبة / Arbeitnehmerveranlagung",
+          "labelShort": "استرداد الضريبة",
+          "sub": "استرجاع ضريبة الرواتب المدفوعة بزيادة",
+          "badge": "5 سنوات",
+          "description": "يتعلق هذا بـ Arbeitnehmerveranlagung، والذي يُعرف غالبًا باسم استرداد الضريبة. ومن خلاله يمكنك استرجاع ضريبة الرواتب المقتطعة بزيادة واحتساب النفقات القابلة للخصم.",
+          "warning": "مهم: لديك عادةً خمس سنوات لتقديم Arbeitnehmerveranlagung الطوعي. أما في الحالات الإلزامية فتسري مهل أقصر.",
+          "steps": [
+            {
+              "title": "تحقق مما إذا كان Arbeitnehmerveranlagung مناسبًا",
+              "desc": "إذا كنت خاضعًا لضريبة الرواتب، ففي معظم الحالات يكون Arbeitnehmerveranlagung هو الإجراء الصحيح وليس الإقرار الضريبي العام."
+            },
+            {
+              "title": "استخدم FinanzOnline أو حضّر نموذج L1",
+              "desc": "أسهل طريقة هي استخدام FinanzOnline. ويمكن بديلًا عن ذلك استخدام نموذج L1."
+            },
+            {
+              "title": "اجمع الإثباتات والإيصالات",
+              "desc": "حضّر الإيصالات الخاصة بالمصاريف المهنية والمصاريف الخاصة والأعباء الاستثنائية."
+            },
+            {
+              "title": "أرسل الطلب وانتظر القرار",
+              "desc": "قدّم كل شيء ثم انتظر القرار الضريبي."
+            }
+          ],
+          "docs": [
+            "إمكانية الوصول إلى FinanzOnline أو نموذج L1",
+            "إيصالات المصاريف المهنية",
+            "إيصالات المصاريف الخاصة أو الأعباء الاستثنائية",
+            "رقم IBAN لاسترداد محتمل"
+          ],
+          "links": [
+            {
+              "label": "Arbeitnehmerveranlagung - نظرة عامة رسمية",
+              "url": "https://eausweise.oesterreich.gv.at/themen/arbeit_beruf_und_pension/arbeitnehmerveranlagung/Seite.340000.html"
+            },
+            {
+              "label": "الاسترداد الضريبي التلقائي",
+              "url": "https://www.oesterreich.gv.at/themen/arbeit_beruf_und_pension/arbeitnehmerveranlagung/Seite.340002.html"
+            },
+            {
+              "label": "FinanzOnline",
+              "url": "https://finanzonline.bmf.gv.at"
+            },
+            {
+              "label": "نموذج L1 - خدمة النماذج الرسمية",
+              "url": "https://www.oesterreich.gv.at/de/formsearch/form/47"
+            },
+            {
+              "label": "مساعدة تعبئة L2 - PDF",
+              "url": "https://www.oesterreich.gv.at/de/formsearch/form/1010"
+            }
+          ]
         }
-      ],
-      "docs": [
-        "Zugang zu FinanzOnline oder Formular L1",
-        "Belege für Werbungskosten",
-        "Belege für Sonderausgaben oder außergewöhnliche Belastungen",
-        "IBAN für eine mögliche Gutschrift"
-      ],
-      "docsEn": [
-        "Access to FinanzOnline or form L1",
-        "Receipts for deductible work-related expenses",
-        "Receipts for special expenses or extraordinary burdens",
-        "IBAN for a possible refund"
-      ],
-      "links": [
-        {
-          "label": "Arbeitnehmerveranlagung - offizieller Überblick",
-          "url": "https://eausweise.oesterreich.gv.at/themen/arbeit_beruf_und_pension/arbeitnehmerveranlagung/Seite.340000.html"
+      }
+    },
+    {
+      "id": "id-austria",
+      "icon": "shield",
+      "iconColor": "#0F766E",
+      "iconBg": "#CCFBF1",
+      "urgency": "info",
+      "translations": {
+        "de": {
+          "label": "ID Austria einrichten",
+          "labelShort": "ID Austria",
+          "sub": "Digitale Identität für Behörden-Services nutzen",
+          "badge": "Digitales Amt",
+          "description": "Mit der ID Austria kannst du dich in Österreich sicher online ausweisen und viele digitale Behörden-Services nutzen. Je nach Ausgangslage klappt der Umstieg online oder du brauchst zusätzlich einen Termin bei einer Registrierungsbehörde.",
+          "warning": "Wichtig: Ob du alles online erledigen kannst oder persönlich erscheinen musst, hängt davon ab, ob du schon eine passende Vorregistrierung oder frühere Handy-Signatur hast.",
+          "steps": [
+            {
+              "title": "Ausgangslage prüfen",
+              "desc": "Schau zuerst nach, ob du schon eine Handy-Signatur oder eine bestehende ID Austria hast. Davon hängt der weitere Weg ab."
+            },
+            {
+              "title": "App „Digitales Amt“ vorbereiten",
+              "desc": "Installiere oder aktualisiere die App „Digitales Amt“. Viele Schritte laufen direkt darüber."
+            },
+            {
+              "title": "Online umsteigen oder vorregistrieren",
+              "desc": "Wenn du die Voraussetzungen erfüllst, kannst du online umsteigen. Sonst startest du mit einer Online-Vorregistrierung."
+            },
+            {
+              "title": "Falls nötig Termin bei der Behörde wahrnehmen",
+              "desc": "Für die Vollfunktion oder eine neue Registrierung kann ein persönlicher Termin zur Identitätsfeststellung nötig sein."
+            },
+            {
+              "title": "Registrierung abschließen und testen",
+              "desc": "Nach dem Abschluss kannst du dich bei unterstützten Online-Services anmelden und prüfen, ob alles funktioniert."
+            }
+          ],
+          "docs": [
+            "Smartphone mit aktueller App „Digitales Amt“",
+            "Reisepass oder Personalausweis",
+            "Je nach Fall aktuelles Passfoto",
+            "Falls vorhanden bestehende Handy-Signatur oder ID Austria"
+          ],
+          "links": [
+            {
+              "label": "ID Austria – offizieller Überblick",
+              "url": "https://www.oesterreich.gv.at/id-austria"
+            },
+            {
+              "label": "FAQ zur ID Austria",
+              "url": "https://www.oesterreich.gv.at/id-austria/haeufige-fragen/allgemeines-zu-id-austria"
+            },
+            {
+              "label": "Hilfe zur ID Austria",
+              "url": "https://www.oesterreich.gv.at/hilfe/Hilfe-zu-id-austria.html"
+            }
+          ]
         },
-        {
-          "label": "Automatischer Steuerausgleich",
-          "url": "https://www.oesterreich.gv.at/themen/arbeit_beruf_und_pension/arbeitnehmerveranlagung/Seite.340002.html"
+        "en": {
+          "label": "Set Up ID Austria",
+          "labelShort": "ID Austria",
+          "sub": "Use your digital identity for official online services",
+          "badge": "Digitales Amt",
+          "description": "With ID Austria, you can identify yourself securely online in Austria and use many digital public services. Depending on your starting point, the setup may work online or require an additional appointment at a registration authority.",
+          "warning": "Important: Whether you can complete everything online or have to appear in person depends on whether you already have a suitable pre-registration or previous mobile signature.",
+          "steps": [
+            {
+              "title": "Check your starting point",
+              "desc": "First check whether you already have a mobile signature or an existing ID Austria. The next steps depend on that."
+            },
+            {
+              "title": "Prepare the Digitales Amt app",
+              "desc": "Install or update the Digitales Amt app. Many setup steps run through it."
+            },
+            {
+              "title": "Switch online or pre-register",
+              "desc": "If you meet the requirements, you can switch online. Otherwise, start with an online pre-registration."
+            },
+            {
+              "title": "Attend an authority appointment if needed",
+              "desc": "For the full function or a new registration, an in-person identity check may be required."
+            },
+            {
+              "title": "Complete setup and test it",
+              "desc": "After setup, you can sign in to supported online services and check whether everything works."
+            }
+          ],
+          "docs": [
+            "Smartphone with the current Digitales Amt app",
+            "Passport or ID card",
+            "Current passport photo if required in your case",
+            "Existing mobile signature or ID Austria if available"
+          ],
+          "links": [
+            {
+              "label": "ID Austria – offizieller Überblick",
+              "url": "https://www.oesterreich.gv.at/id-austria"
+            },
+            {
+              "label": "FAQ zur ID Austria",
+              "url": "https://www.oesterreich.gv.at/id-austria/haeufige-fragen/allgemeines-zu-id-austria"
+            },
+            {
+              "label": "Hilfe zur ID Austria",
+              "url": "https://www.oesterreich.gv.at/hilfe/Hilfe-zu-id-austria.html"
+            }
+          ]
         },
-        {
-          "label": "FinanzOnline",
-          "url": "https://finanzonline.bmf.gv.at"
+        "ru": {
+          "label": "Настройка ID Austria",
+          "labelShort": "ID Austria",
+          "sub": "Использовать цифровую идентификацию для официальных онлайн-сервисов",
+          "badge": "Digitales Amt",
+          "description": "С помощью ID Austria можно безопасно подтверждать свою личность онлайн в Австрии и пользоваться многими цифровыми государственными сервисами. В зависимости от исходной ситуации переход возможен онлайн или с личным визитом в орган регистрации.",
+          "warning": "Важно: сможете ли вы всё сделать онлайн или потребуется личное присутствие, зависит от того, есть ли у вас подходящая предварительная регистрация или прежняя Handy-Signatur.",
+          "steps": [
+            {
+              "title": "Проверьте исходную ситуацию",
+              "desc": "Проверьте, есть ли у вас уже Handy-Signatur или существующая ID Austria. От этого зависит дальнейший путь."
+            },
+            {
+              "title": "Подготовьте приложение Digitales Amt",
+              "desc": "Установите или обновите приложение Digitales Amt. Многие шаги выполняются именно через него."
+            },
+            {
+              "title": "Перейдите онлайн или начните предварительную регистрацию",
+              "desc": "Если условия выполнены, можно перейти онлайн. Иначе начните с онлайн-предрегистрации."
+            },
+            {
+              "title": "При необходимости посетите орган лично",
+              "desc": "Для полной функции или новой регистрации может потребоваться личный визит для проверки личности."
+            },
+            {
+              "title": "Завершите регистрацию и проверьте работу",
+              "desc": "После завершения попробуйте войти в поддерживаемые онлайн-сервисы и проверьте, всё ли работает."
+            }
+          ],
+          "docs": [
+            "Смартфон с актуальным приложением Digitales Amt",
+            "Загранпаспорт или удостоверение личности",
+            "При необходимости актуальное фото",
+            "Если есть, прежняя Handy-Signatur или ID Austria"
+          ],
+          "links": [
+            {
+              "label": "ID Austria - официальный обзор",
+              "url": "https://www.oesterreich.gv.at/id-austria"
+            },
+            {
+              "label": "Часто задаваемые вопросы по ID Austria",
+              "url": "https://www.oesterreich.gv.at/id-austria/haeufige-fragen/allgemeines-zu-id-austria"
+            },
+            {
+              "label": "Помощь по ID Austria",
+              "url": "https://www.oesterreich.gv.at/hilfe/Hilfe-zu-id-austria.html"
+            }
+          ]
+        },
+        "tr": {
+          "label": "ID Austria kurulumu",
+          "labelShort": "ID Austria",
+          "sub": "Resmi çevrim içi hizmetler için dijital kimlik kullanma",
+          "badge": "Digitales Amt",
+          "description": "ID Austria ile Avusturya’da kimliğinizi çevrim içi güvenli şekilde doğrulayabilir ve birçok resmi dijital hizmeti kullanabilirsiniz. Başlangıç durumunuza göre işlem çevrim içi tamamlanabilir veya kayıt makamında randevu gerekebilir.",
+          "warning": "Önemli: Her şeyi çevrim içi yapıp yapamayacağınız ya da şahsen gitmeniz gerekip gerekmediği mevcut ön kaydınıza veya eski Handy-Signatur durumunuza bağlıdır.",
+          "steps": [
+            {
+              "title": "Başlangıç durumunu kontrol et",
+              "desc": "Eski bir Handy-Signatur ya da mevcut bir ID Austria’nız olup olmadığını kontrol edin. Sonraki adımlar buna bağlıdır."
+            },
+            {
+              "title": "Digitales Amt uygulamasını hazırla",
+              "desc": "Digitales Amt uygulamasını kurun veya güncelleyin. Birçok adım doğrudan bunun üzerinden yürür."
+            },
+            {
+              "title": "Çevrim içi geçiş yap veya ön kayıt başlat",
+              "desc": "Koşulları sağlıyorsanız çevrim içi geçiş yapabilirsiniz. Aksi halde çevrim içi ön kayıtla başlayın."
+            },
+            {
+              "title": "Gerekirse kuruma şahsen git",
+              "desc": "Tam işlev veya yeni kayıt için kimlik doğrulaması amacıyla şahsen randevu gerekebilir."
+            },
+            {
+              "title": "Kaydı tamamla ve test et",
+              "desc": "Kurulum tamamlandıktan sonra desteklenen çevrim içi hizmetlerde giriş yapmayı deneyin ve her şeyin çalıştığını kontrol edin."
+            }
+          ],
+          "docs": [
+            "Güncel Digitales Amt uygulamasına sahip akıllı telefon",
+            "Pasaport veya kimlik kartı",
+            "Gerekirse güncel vesikalık fotoğraf",
+            "Varsa mevcut Handy-Signatur veya ID Austria"
+          ],
+          "links": [
+            {
+              "label": "ID Austria - resmi genel bakış",
+              "url": "https://www.oesterreich.gv.at/id-austria"
+            },
+            {
+              "label": "ID Austria sık sorulan sorular",
+              "url": "https://www.oesterreich.gv.at/id-austria/haeufige-fragen/allgemeines-zu-id-austria"
+            },
+            {
+              "label": "ID Austria yardımı",
+              "url": "https://www.oesterreich.gv.at/hilfe/Hilfe-zu-id-austria.html"
+            }
+          ]
+        },
+        "uk": {
+          "label": "Налаштування ID Austria",
+          "labelShort": "ID Austria",
+          "sub": "Використання цифрової ідентифікації для офіційних онлайн-сервісів",
+          "badge": "Digitales Amt",
+          "description": "За допомогою ID Austria можна безпечно підтверджувати свою особу онлайн в Австрії та користуватися багатьма цифровими державними сервісами. Залежно від ситуації налаштування може пройти онлайн або вимагати візиту до реєстраційного органу.",
+          "warning": "Важливо: чи можна все зробити онлайн, чи потрібно з’явитися особисто, залежить від наявності відповідної попередньої реєстрації або старої Handy-Signatur.",
+          "steps": [
+            {
+              "title": "Перевірте вихідну ситуацію",
+              "desc": "Перевірте, чи є у вас уже Handy-Signatur або чинна ID Austria. Від цього залежить подальший шлях."
+            },
+            {
+              "title": "Підготуйте застосунок Digitales Amt",
+              "desc": "Встановіть або оновіть застосунок Digitales Amt. Багато кроків проходять саме через нього."
+            },
+            {
+              "title": "Перейдіть онлайн або почніть попередню реєстрацію",
+              "desc": "Якщо умови виконані, можна перейти онлайн. Інакше почніть з онлайн-попередньої реєстрації."
+            },
+            {
+              "title": "За потреби відвідайте орган особисто",
+              "desc": "Для повної функціональності або нової реєстрації може знадобитися особистий візит для перевірки особи."
+            },
+            {
+              "title": "Завершіть реєстрацію та перевірте роботу",
+              "desc": "Після завершення спробуйте увійти до підтримуваних онлайн-сервісів і перевірте, чи все працює."
+            }
+          ],
+          "docs": [
+            "Смартфон з актуальним застосунком Digitales Amt",
+            "Закордонний паспорт або посвідчення особи",
+            "За потреби актуальне фото",
+            "Якщо є, чинна Handy-Signatur або ID Austria"
+          ],
+          "links": [
+            {
+              "label": "ID Austria - офіційний огляд",
+              "url": "https://www.oesterreich.gv.at/id-austria"
+            },
+            {
+              "label": "Часті запитання про ID Austria",
+              "url": "https://www.oesterreich.gv.at/id-austria/haeufige-fragen/allgemeines-zu-id-austria"
+            },
+            {
+              "label": "Допомога щодо ID Austria",
+              "url": "https://www.oesterreich.gv.at/hilfe/Hilfe-zu-id-austria.html"
+            }
+          ]
+        },
+        "ar": {
+          "label": "إعداد ID Austria",
+          "labelShort": "ID Austria",
+          "sub": "استخدام الهوية الرقمية للخدمات الرسمية عبر الإنترنت",
+          "badge": "Digitales Amt",
+          "description": "باستخدام ID Austria يمكنك إثبات هويتك بأمان عبر الإنترنت في النمسا واستخدام العديد من الخدمات الحكومية الرقمية. ووفقًا لوضعك الحالي قد يتم الإعداد عبر الإنترنت أو قد تحتاج إلى موعد لدى جهة التسجيل.",
+          "warning": "مهم: إمكانية إتمام كل شيء عبر الإنترنت أو الحاجة إلى الحضور شخصيًا تعتمد على ما إذا كانت لديك تسجيلات سابقة مناسبة أو Handy-Signatur قديمة.",
+          "steps": [
+            {
+              "title": "تحقق من وضعك الحالي",
+              "desc": "تحقق مما إذا كانت لديك بالفعل Handy-Signatur أو ID Austria قائمة، لأن ذلك يحدد الخطوات التالية."
+            },
+            {
+              "title": "حضّر تطبيق Digitales Amt",
+              "desc": "قم بتثبيت تطبيق Digitales Amt أو تحديثه. كثير من الخطوات تتم مباشرة من خلاله."
+            },
+            {
+              "title": "انتقل عبر الإنترنت أو ابدأ التسجيل المسبق",
+              "desc": "إذا كانت الشروط متوافرة يمكنك الانتقال عبر الإنترنت، وإلا ابدأ بالتسجيل المسبق عبر الإنترنت."
+            },
+            {
+              "title": "احضر شخصيًا عند الحاجة",
+              "desc": "قد يلزم موعد شخصي لإثبات الهوية من أجل التفعيل الكامل أو التسجيل الجديد."
+            },
+            {
+              "title": "أكمل التسجيل واختبره",
+              "desc": "بعد الانتهاء حاول تسجيل الدخول إلى الخدمات الإلكترونية المدعومة وتأكد من أن كل شيء يعمل."
+            }
+          ],
+          "docs": [
+            "هاتف ذكي مع تطبيق Digitales Amt المحدث",
+            "جواز السفر أو بطاقة الهوية",
+            "صورة حديثة عند الحاجة",
+            "إن وجدت، Handy-Signatur أو ID Austria سابقة"
+          ],
+          "links": [
+            {
+              "label": "ID Austria - نظرة عامة رسمية",
+              "url": "https://www.oesterreich.gv.at/id-austria"
+            },
+            {
+              "label": "الأسئلة الشائعة حول ID Austria",
+              "url": "https://www.oesterreich.gv.at/id-austria/haeufige-fragen/allgemeines-zu-id-austria"
+            },
+            {
+              "label": "مساعدة ID Austria",
+              "url": "https://www.oesterreich.gv.at/hilfe/Hilfe-zu-id-austria.html"
+            }
+          ]
         }
-      ]
+      }
+    },
+    {
+      "id": "strafregister",
+      "icon": "file-text",
+      "iconColor": "#7C2D12",
+      "iconBg": "#FEE2E2",
+      "urgency": "info",
+      "translations": {
+        "de": {
+          "label": "Strafregisterbescheinigung",
+          "labelShort": "Strafregister",
+          "sub": "Nachweis für Bewerbung, Ehrenamt oder Behördengang",
+          "badge": "oft 3 Monate",
+          "description": "Die Strafregisterbescheinigung zeigt, ob Verurteilungen im Strafregister eingetragen sind oder nicht. Sie wird oft für Bewerbungen, bestimmte Berufe oder ehrenamtliche Tätigkeiten verlangt und kann in vielen Fällen auch online beantragt werden.",
+          "warning": "Gut zu wissen: In vielen Fällen darf die Bescheinigung bei Vorlage nicht älter als drei Monate sein. Für spezielle Varianten können zusätzliche Nachweise nötig sein.",
+          "steps": [
+            {
+              "title": "Prüfen, welche Bescheinigung verlangt wird",
+              "desc": "Klär zuerst, ob die normale Strafregisterbescheinigung reicht oder ob eine spezielle Variante verlangt wird."
+            },
+            {
+              "title": "Online-Antrag oder Behördengang wählen",
+              "desc": "Die normale Strafregisterbescheinigung kannst du in vielen Fällen online beantragen. Für andere Fälle kann ein Behördengang nötig sein."
+            },
+            {
+              "title": "Identitätsnachweis bereitlegen",
+              "desc": "Halte deinen Ausweis bereit. Für spezielle Bescheinigungen kann zusätzlich eine Bestätigung der Stelle nötig sein, bei der du sie vorlegen musst."
+            },
+            {
+              "title": "Antrag stellen",
+              "desc": "Stell den Antrag online oder bei der zuständigen Stelle und achte darauf, ob die Bescheinigung an eine bestimmte Vorlage gebunden ist."
+            }
+          ],
+          "docs": [
+            "Reisepass oder Personalausweis",
+            "ID Austria oder EU Login für den Online-Antrag",
+            "Je nach Fall Bestätigung der anfordernden Stelle",
+            "Bei EU-Staatsangehörigkeit eventuell zusätzliche Angaben zum Herkunftsstaat"
+          ],
+          "links": [
+            {
+              "label": "Strafregisterbescheinigung – offizieller Überblick",
+              "url": "https://www.oesterreich.gv.at/de/themen/persoenliche_dokumente_und_bestaetigungen/strafregister/Seite.300020"
+            },
+            {
+              "label": "Strafregisterbescheinigung – eAusweise",
+              "url": "https://eausweise.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/strafregister/Seite.300020.html"
+            },
+            {
+              "label": "Antragsformular Strafregisterbescheinigung",
+              "url": "https://www.oesterreich.gv.at/dam/jcr%3Aaa6354f0-bb2f-4eee-b3ad-210dc0f0e403/StrafregisterbescheinigungAntrag.pdf"
+            }
+          ]
+        },
+        "en": {
+          "label": "Criminal Record Certificate",
+          "labelShort": "Record Certificate",
+          "sub": "Proof for applications, volunteering or official matters",
+          "badge": "often 3 months",
+          "description": "The criminal record certificate shows whether convictions are recorded in the criminal register or not. It is often required for job applications, certain professions or volunteer activities and can often be requested online.",
+          "warning": "Good to know: In many cases, the certificate must not be older than three months when you submit it. Special variants may require additional proof.",
+          "steps": [
+            {
+              "title": "Check which certificate is required",
+              "desc": "First clarify whether the standard certificate is enough or whether a special version is required."
+            },
+            {
+              "title": "Choose online application or authority visit",
+              "desc": "In many cases, the standard certificate can be applied for online. In other cases, you may need to go to an authority."
+            },
+            {
+              "title": "Prepare proof of identity",
+              "desc": "Keep your ID ready. Special certificates may also require a confirmation from the organisation or authority requesting it."
+            },
+            {
+              "title": "Submit the application",
+              "desc": "Submit the application online or at the responsible authority and check whether the certificate is tied to a specific purpose."
+            }
+          ],
+          "docs": [
+            "Passport or ID card",
+            "ID Austria or EU Login for the online application",
+            "Confirmation from the requesting organisation if required",
+            "For EU citizens, possibly additional details about the state of origin"
+          ],
+          "links": [
+            {
+              "label": "Strafregisterbescheinigung – offizieller Überblick",
+              "url": "https://www.oesterreich.gv.at/de/themen/persoenliche_dokumente_und_bestaetigungen/strafregister/Seite.300020"
+            },
+            {
+              "label": "Strafregisterbescheinigung – eAusweise",
+              "url": "https://eausweise.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/strafregister/Seite.300020.html"
+            },
+            {
+              "label": "Antragsformular Strafregisterbescheinigung",
+              "url": "https://www.oesterreich.gv.at/dam/jcr%3Aaa6354f0-bb2f-4eee-b3ad-210dc0f0e403/StrafregisterbescheinigungAntrag.pdf"
+            }
+          ]
+        },
+        "ru": {
+          "label": "Справка о несудимости",
+          "labelShort": "Справка",
+          "sub": "Подтверждение для работы, волонтёрства или официальных процедур",
+          "badge": "часто 3 месяца",
+          "description": "Справка о несудимости показывает, есть ли записи о судимостях в уголовном реестре. Она часто требуется для трудоустройства, некоторых профессий или волонтёрской деятельности и во многих случаях может быть запрошена онлайн.",
+          "warning": "Полезно знать: во многих случаях при подаче справка не должна быть старше трёх месяцев. Для специальных вариантов могут понадобиться дополнительные подтверждения.",
+          "steps": [
+            {
+              "title": "Проверьте, какая справка требуется",
+              "desc": "Сначала уточните, достаточно ли стандартной справки о несудимости или требуется специальный вариант."
+            },
+            {
+              "title": "Выберите онлайн-заявку или визит в орган",
+              "desc": "Во многих случаях стандартную справку можно запросить онлайн. В других случаях нужен визит в орган."
+            },
+            {
+              "title": "Подготовьте удостоверение личности",
+              "desc": "Подготовьте удостоверение личности. Для специальных справок может дополнительно потребоваться подтверждение от запрашивающей организации."
+            },
+            {
+              "title": "Подайте заявление",
+              "desc": "Подайте заявление онлайн или в компетентный орган и проверьте, привязана ли справка к конкретной цели."
+            }
+          ],
+          "docs": [
+            "Загранпаспорт или удостоверение личности",
+            "ID Austria или EU Login для онлайн-заявки",
+            "При необходимости подтверждение от запрашивающей организации",
+            "Для граждан ЕС при необходимости дополнительные данные о стране происхождения"
+          ],
+          "links": [
+            {
+              "label": "Справка о несудимости - официальный обзор",
+              "url": "https://www.oesterreich.gv.at/de/themen/persoenliche_dokumente_und_bestaetigungen/strafregister/Seite.300020"
+            },
+            {
+              "label": "Справка о несудимости - eAusweise",
+              "url": "https://eausweise.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/strafregister/Seite.300020.html"
+            },
+            {
+              "label": "Форма заявления на справку - PDF",
+              "url": "https://www.oesterreich.gv.at/dam/jcr%3Aaa6354f0-bb2f-4eee-b3ad-210dc0f0e403/StrafregisterbescheinigungAntrag.pdf"
+            }
+          ]
+        },
+        "tr": {
+          "label": "Adli sicil kaydı belgesi",
+          "labelShort": "Adli sicil",
+          "sub": "İş başvurusu, gönüllü faaliyet veya resmi işlem için belge",
+          "badge": "genelde 3 ay",
+          "description": "Adli sicil kaydı belgesi, ceza sicilinde kayıt bulunup bulunmadığını gösterir. İş başvuruları, bazı meslekler veya gönüllü faaliyetler için sıkça istenir ve birçok durumda çevrim içi başvurulabilir.",
+          "warning": "Bilmekte fayda var: Çoğu durumda belge sunulduğunda üç aydan eski olmamalıdır. Özel türler için ek kanıtlar gerekebilir.",
+          "steps": [
+            {
+              "title": "Hangi belgenin istendiğini kontrol et",
+              "desc": "Önce standart adli sicil kaydının yeterli olup olmadığını ya da özel bir tür gerekip gerekmediğini netleştirin."
+            },
+            {
+              "title": "Çevrim içi başvuru mu kurum ziyareti mi seç",
+              "desc": "Standart belge birçok durumda çevrim içi istenebilir. Bazı durumlarda kuruma gitmek gerekir."
+            },
+            {
+              "title": "Kimlik kanıtını hazırla",
+              "desc": "Kimliğinizi hazır bulundurun. Özel belgeler için ayrıca talep eden kurumdan onay gerekebilir."
+            },
+            {
+              "title": "Başvuruyu yap",
+              "desc": "Başvuruyu çevrim içi ya da yetkili makamda yapın ve belgenin belirli bir amaçla sınırlı olup olmadığını kontrol edin."
+            }
+          ],
+          "docs": [
+            "Pasaport veya kimlik kartı",
+            "Çevrim içi başvuru için ID Austria veya EU Login",
+            "Gerekirse talep eden kurumun onayı",
+            "AB vatandaşları için gerekirse menşe ülke bilgileri"
+          ],
+          "links": [
+            {
+              "label": "Adli sicil belgesi - resmi genel bakış",
+              "url": "https://www.oesterreich.gv.at/de/themen/persoenliche_dokumente_und_bestaetigungen/strafregister/Seite.300020"
+            },
+            {
+              "label": "Adli sicil belgesi - eAusweise",
+              "url": "https://eausweise.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/strafregister/Seite.300020.html"
+            },
+            {
+              "label": "Adli sicil başvuru formu - PDF",
+              "url": "https://www.oesterreich.gv.at/dam/jcr%3Aaa6354f0-bb2f-4eee-b3ad-210dc0f0e403/StrafregisterbescheinigungAntrag.pdf"
+            }
+          ]
+        },
+        "uk": {
+          "label": "Довідка про несудимість",
+          "labelShort": "Несудимість",
+          "sub": "Підтвердження для роботи, волонтерства або офіційних процедур",
+          "badge": "часто 3 місяці",
+          "description": "Довідка про несудимість показує, чи є записи про судимості в кримінальному реєстрі. Вона часто потрібна для працевлаштування, деяких професій або волонтерської діяльності й у багатьох випадках може бути замовлена онлайн.",
+          "warning": "Корисно знати: у багатьох випадках довідка під час подання не повинна бути старшою за три місяці. Для спеціальних варіантів можуть знадобитися додаткові підтвердження.",
+          "steps": [
+            {
+              "title": "Перевірте, яка довідка потрібна",
+              "desc": "Спочатку уточніть, чи достатньо стандартної довідки про несудимість, чи потрібен спеціальний варіант."
+            },
+            {
+              "title": "Оберіть онлайн-заяву або візит до органу",
+              "desc": "У багатьох випадках стандартну довідку можна замовити онлайн. В інших випадках потрібен візит до органу."
+            },
+            {
+              "title": "Підготуйте документ, що посвідчує особу",
+              "desc": "Підготуйте посвідчення особи. Для спеціальних довідок додатково може знадобитися підтвердження від організації, що її вимагає."
+            },
+            {
+              "title": "Подайте заяву",
+              "desc": "Подайте заяву онлайн або в компетентний орган і перевірте, чи довідка прив’язана до конкретної мети."
+            }
+          ],
+          "docs": [
+            "Закордонний паспорт або посвідчення особи",
+            "ID Austria або EU Login для онлайн-заяви",
+            "За потреби підтвердження від організації, яка запитує довідку",
+            "Для громадян ЄС за потреби додаткові дані про країну походження"
+          ],
+          "links": [
+            {
+              "label": "Довідка про несудимість - офіційний огляд",
+              "url": "https://www.oesterreich.gv.at/de/themen/persoenliche_dokumente_und_bestaetigungen/strafregister/Seite.300020"
+            },
+            {
+              "label": "Довідка про несудимість - eAusweise",
+              "url": "https://eausweise.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/strafregister/Seite.300020.html"
+            },
+            {
+              "label": "Форма заяви на довідку - PDF",
+              "url": "https://www.oesterreich.gv.at/dam/jcr%3Aaa6354f0-bb2f-4eee-b3ad-210dc0f0e403/StrafregisterbescheinigungAntrag.pdf"
+            }
+          ]
+        },
+        "ar": {
+          "label": "شهادة السجل الجنائي",
+          "labelShort": "السجل الجنائي",
+          "sub": "إثبات للتوظيف أو العمل التطوعي أو المعاملات الرسمية",
+          "badge": "غالبًا 3 أشهر",
+          "description": "تُظهر شهادة السجل الجنائي ما إذا كانت هناك إدانات مسجلة في السجل الجنائي أم لا. وغالبًا ما تُطلب للتوظيف أو لبعض المهن أو للأعمال التطوعية، ويمكن طلبها عبر الإنترنت في كثير من الحالات.",
+          "warning": "من المفيد معرفته: في كثير من الحالات يجب ألا يزيد عمر الشهادة على ثلاثة أشهر عند تقديمها. وقد تكون هناك حاجة إلى مستندات إضافية لبعض الأنواع الخاصة.",
+          "steps": [
+            {
+              "title": "تحقق من نوع الشهادة المطلوبة",
+              "desc": "تحقق أولًا مما إذا كانت شهادة السجل الجنائي العادية كافية أم أن هناك حاجة إلى نوع خاص."
+            },
+            {
+              "title": "اختر الطلب عبر الإنترنت أو زيارة الجهة",
+              "desc": "في كثير من الحالات يمكن طلب الشهادة العادية عبر الإنترنت. وفي حالات أخرى يلزم الذهاب إلى الجهة المختصة."
+            },
+            {
+              "title": "حضّر إثبات الهوية",
+              "desc": "جهّز إثبات الهوية. وقد يلزم أيضًا تأكيد من الجهة التي تطلب الشهادة في بعض الحالات الخاصة."
+            },
+            {
+              "title": "قدّم الطلب",
+              "desc": "قدّم الطلب عبر الإنترنت أو لدى الجهة المختصة وتحقق مما إذا كانت الشهادة مرتبطة بغرض محدد."
+            }
+          ],
+          "docs": [
+            "جواز السفر أو بطاقة الهوية",
+            "ID Austria أو EU Login للطلب عبر الإنترنت",
+            "تأكيد من الجهة الطالبة عند الحاجة",
+            "للمواطنين من الاتحاد الأوروبي قد تُطلب بيانات إضافية عن دولة المنشأ"
+          ],
+          "links": [
+            {
+              "label": "شهادة السجل الجنائي - نظرة عامة رسمية",
+              "url": "https://www.oesterreich.gv.at/de/themen/persoenliche_dokumente_und_bestaetigungen/strafregister/Seite.300020"
+            },
+            {
+              "label": "شهادة السجل الجنائي - eAusweise",
+              "url": "https://eausweise.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/strafregister/Seite.300020.html"
+            },
+            {
+              "label": "نموذج طلب شهادة السجل الجنائي - PDF",
+              "url": "https://www.oesterreich.gv.at/dam/jcr%3Aaa6354f0-bb2f-4eee-b3ad-210dc0f0e403/StrafregisterbescheinigungAntrag.pdf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "reisepass",
+      "icon": "file-text",
+      "iconColor": "#1D4ED8",
+      "iconBg": "#DBEAFE",
+      "urgency": "warn",
+      "translations": {
+        "de": {
+          "label": "Reisepass neu beantragen",
+          "labelShort": "Reisepass",
+          "sub": "Bei Ablauf, Verlust, Diebstahl oder Namensänderung",
+          "badge": "Termin prüfen",
+          "description": "Wenn dein Reisepass abgelaufen ist, verloren ging, gestohlen wurde oder nicht mehr zu deinen aktuellen Daten passt, brauchst du in vielen Fällen einen neuen Reisepass. Manche Passbehörden arbeiten mit Terminvergabe, daher lohnt es sich, das vorher zu prüfen.",
+          "warning": "Wichtig: Für Reisen können je nach Zielland zusätzliche Anforderungen wie eine bestimmte Restgültigkeit gelten. Verbindlich sind immer die aktuellen Reise- und Behördeninformationen.",
+          "steps": [
+            {
+              "title": "Grund für die Neuausstellung klären",
+              "desc": "Prüf zuerst, ob es um Ablauf, Verlust, Diebstahl, Namensänderung oder einen anderen typischen Fall geht."
+            },
+            {
+              "title": "Zuständige Passbehörde und Termin prüfen",
+              "desc": "Schau auf der Website der zuständigen Behörde nach, ob du einen Termin brauchst oder die Antragstellung auch ohne Termin möglich ist."
+            },
+            {
+              "title": "Unterlagen vorbereiten",
+              "desc": "Halte die üblichen Unterlagen bereit. Je nach Fall können zusätzliche Nachweise nötig sein."
+            },
+            {
+              "title": "Antrag persönlich stellen",
+              "desc": "Der Antrag wird grundsätzlich persönlich bei der Passbehörde gestellt. Bei Minderjährigen gelten zusätzliche Regeln."
+            }
+          ],
+          "docs": [
+            "Alten Reisepass, falls vorhanden",
+            "Passfoto nach den aktuellen Vorgaben",
+            "Reisepass oder Personalausweis zur Identitätsfeststellung",
+            "Je nach Fall Nachweise zu Namensänderung, Verlust oder Diebstahl"
+          ],
+          "links": [
+            {
+              "label": "Reisepass – Überblick",
+              "url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass.html"
+            },
+            {
+              "label": "Reisepass – Neuausstellung",
+              "url": "https://eausweise.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html"
+            },
+            {
+              "label": "Antrag auf Reisepass – PDF",
+              "url": "https://www.oesterreich.gv.at/dam/jcr%3Ac3739a08-078f-4647-8be3-2a23ca9fa8fd/Antrag_auf_Reisepass_140317.pdf"
+            },
+            {
+              "label": "Ausweis-Erinnerungsservice",
+              "url": "https://eausweise.oesterreich.gv.at/landingpages/reisepass.html"
+            }
+          ]
+        },
+        "en": {
+          "label": "Apply for a New Passport",
+          "labelShort": "Passport",
+          "sub": "For expiry, loss, theft or change of name",
+          "badge": "Check appointment",
+          "description": "If your passport has expired, been lost, stolen or no longer matches your current details, you will often need a new passport. Some passport authorities require appointments, so it is worth checking in advance.",
+          "warning": "Important: Depending on the destination, additional requirements such as minimum remaining validity may apply. Current travel and authority information is always decisive.",
+          "steps": [
+            {
+              "title": "Clarify why you need a new passport",
+              "desc": "First check whether this is about expiry, loss, theft, a change of name or another typical case."
+            },
+            {
+              "title": "Check the responsible authority and appointment rules",
+              "desc": "Check the website of the responsible authority to see whether you need an appointment or can apply without one."
+            },
+            {
+              "title": "Prepare your documents",
+              "desc": "Prepare the usual documents. Depending on the case, additional proof may be required."
+            },
+            {
+              "title": "Apply in person",
+              "desc": "As a rule, the application must be submitted in person at the passport authority. Additional rules apply for minors."
+            }
+          ],
+          "docs": [
+            "Old passport, if available",
+            "Passport photo that meets current requirements",
+            "Passport or ID card for identification",
+            "Depending on the case, proof of name change, loss or theft"
+          ],
+          "links": [
+            {
+              "label": "Reisepass – Überblick",
+              "url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass.html"
+            },
+            {
+              "label": "Reisepass – Neuausstellung",
+              "url": "https://eausweise.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html"
+            },
+            {
+              "label": "Antrag auf Reisepass – PDF",
+              "url": "https://www.oesterreich.gv.at/dam/jcr%3Ac3739a08-078f-4647-8be3-2a23ca9fa8fd/Antrag_auf_Reisepass_140317.pdf"
+            },
+            {
+              "label": "Ausweis-Erinnerungsservice",
+              "url": "https://eausweise.oesterreich.gv.at/landingpages/reisepass.html"
+            }
+          ]
+        },
+        "ru": {
+          "label": "Подать на новый загранпаспорт",
+          "labelShort": "Паспорт",
+          "sub": "При окончании срока, утере, краже или смене имени",
+          "badge": "Проверьте запись",
+          "description": "Если ваш загранпаспорт истёк, был потерян, украден или больше не соответствует вашим актуальным данным, во многих случаях нужен новый паспорт. Некоторые паспортные органы работают только по записи, поэтому это стоит проверить заранее.",
+          "warning": "Важно: для поездок в зависимости от страны назначения могут действовать дополнительные требования, например минимальный остаточный срок действия. Решающее значение имеют актуальные официальные данные.",
+          "steps": [
+            {
+              "title": "Уточните причину нового паспорта",
+              "desc": "Сначала проверьте, идёт ли речь об окончании срока, утере, краже, смене имени или другом типичном случае."
+            },
+            {
+              "title": "Проверьте орган и запись",
+              "desc": "Проверьте на сайте компетентного органа, нужен ли вам термин или можно подать заявление без записи."
+            },
+            {
+              "title": "Подготовьте документы",
+              "desc": "Подготовьте обычные документы. В зависимости от случая могут понадобиться дополнительные подтверждения."
+            },
+            {
+              "title": "Подайте заявление лично",
+              "desc": "Заявление обычно подаётся лично в паспортном органе. Для несовершеннолетних действуют дополнительные правила."
+            }
+          ],
+          "docs": [
+            "Старый загранпаспорт, если есть",
+            "Фото на паспорт по актуальным требованиям",
+            "Загранпаспорт или удостоверение личности для подтверждения личности",
+            "При необходимости подтверждения смены имени, утери или кражи"
+          ],
+          "links": [
+            {
+              "label": "Паспорт - обзор",
+              "url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass.html"
+            },
+            {
+              "label": "Паспорт - новое оформление",
+              "url": "https://eausweise.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html"
+            },
+            {
+              "label": "Заявление на паспорт - PDF",
+              "url": "https://www.oesterreich.gv.at/dam/jcr%3Ac3739a08-078f-4647-8be3-2a23ca9fa8fd/Antrag_auf_Reisepass_140317.pdf"
+            },
+            {
+              "label": "Сервис напоминания об удостоверениях",
+              "url": "https://eausweise.oesterreich.gv.at/landingpages/reisepass.html"
+            }
+          ]
+        },
+        "tr": {
+          "label": "Yeni pasaport başvurusu",
+          "labelShort": "Pasaport",
+          "sub": "Süresi bitme, kayıp, çalıntı veya isim değişikliği durumunda",
+          "badge": "Randevuyu kontrol et",
+          "description": "Pasaportunuzun süresi bittiyse, kaybolduysa, çalındıysa veya güncel bilgilerinizle artık uyuşmuyorsa, çoğu durumda yeni bir pasaport gerekir. Bazı pasaport makamları randevu ile çalıştığından bunu önceden kontrol etmek faydalıdır.",
+          "warning": "Önemli: Seyahatlerde gidilecek ülkeye göre belirli kalan geçerlilik süresi gibi ek şartlar olabilir. Güncel resmi seyahat ve makam bilgileri bağlayıcıdır.",
+          "steps": [
+            {
+              "title": "Yeni başvurunun nedenini netleştir",
+              "desc": "Önce bunun süresi dolma, kayıp, çalıntı, isim değişikliği ya da başka tipik bir durum olup olmadığını kontrol edin."
+            },
+            {
+              "title": "Yetkili makamı ve randevuyu kontrol et",
+              "desc": "Yetkili makamın sitesinden randevu gerekip gerekmediğini ya da başvurunun randevusuz mümkün olup olmadığını kontrol edin."
+            },
+            {
+              "title": "Belgeleri hazırla",
+              "desc": "Standart belgeleri hazırlayın. Duruma göre ek kanıtlar gerekebilir."
+            },
+            {
+              "title": "Başvuruyu şahsen yap",
+              "desc": "Başvuru kural olarak pasaport makamında şahsen yapılır. Reşit olmayanlar için ek kurallar geçerlidir."
+            }
+          ],
+          "docs": [
+            "Varsa eski pasaport",
+            "Güncel kurallara uygun vesikalık fotoğraf",
+            "Kimlik tespiti için pasaport veya kimlik kartı",
+            "Gerekirse isim değişikliği, kayıp veya hırsızlıkla ilgili belgeler"
+          ],
+          "links": [
+            {
+              "label": "Pasaport - genel bakış",
+              "url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass.html"
+            },
+            {
+              "label": "Pasaport - yeni düzenleme",
+              "url": "https://eausweise.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html"
+            },
+            {
+              "label": "Pasaport başvuru formu - PDF",
+              "url": "https://www.oesterreich.gv.at/dam/jcr%3Ac3739a08-078f-4647-8be3-2a23ca9fa8fd/Antrag_auf_Reisepass_140317.pdf"
+            },
+            {
+              "label": "Kimlik hatırlatma servisi",
+              "url": "https://eausweise.oesterreich.gv.at/landingpages/reisepass.html"
+            }
+          ]
+        },
+        "uk": {
+          "label": "Подати заяву на новий закордонний паспорт",
+          "labelShort": "Паспорт",
+          "sub": "У разі закінчення строку, втрати, крадіжки або зміни імені",
+          "badge": "Перевірити запис",
+          "description": "Якщо ваш закордонний паспорт закінчився, був загублений, викрадений або більше не відповідає вашим актуальним даним, у багатьох випадках потрібен новий паспорт. Деякі паспортні органи працюють за записом, тому це варто перевірити заздалегідь.",
+          "warning": "Важливо: для подорожей залежно від країни призначення можуть діяти додаткові вимоги, наприклад мінімальний залишковий строк дії. Визначальними є актуальні офіційні дані.",
+          "steps": [
+            {
+              "title": "Уточніть причину нового паспорта",
+              "desc": "Спочатку перевірте, чи йдеться про закінчення строку, втрату, крадіжку, зміну імені або інший типовий випадок."
+            },
+            {
+              "title": "Перевірте орган і запис",
+              "desc": "Перевірте на сайті компетентного органу, чи потрібен запис або чи можлива подача без запису."
+            },
+            {
+              "title": "Підготуйте документи",
+              "desc": "Підготуйте стандартні документи. Залежно від випадку можуть знадобитися додаткові підтвердження."
+            },
+            {
+              "title": "Подайте заяву особисто",
+              "desc": "Заява зазвичай подається особисто в паспортному органі. Для неповнолітніх діють додаткові правила."
+            }
+          ],
+          "docs": [
+            "Старий закордонний паспорт, якщо є",
+            "Фото на паспорт за актуальними вимогами",
+            "Закордонний паспорт або посвідчення особи для підтвердження особи",
+            "За потреби підтвердження зміни імені, втрати або крадіжки"
+          ],
+          "links": [
+            {
+              "label": "Паспорт - огляд",
+              "url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass.html"
+            },
+            {
+              "label": "Паспорт - нове оформлення",
+              "url": "https://eausweise.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html"
+            },
+            {
+              "label": "Заява на паспорт - PDF",
+              "url": "https://www.oesterreich.gv.at/dam/jcr%3Ac3739a08-078f-4647-8be3-2a23ca9fa8fd/Antrag_auf_Reisepass_140317.pdf"
+            },
+            {
+              "label": "Сервіс нагадування про документи",
+              "url": "https://eausweise.oesterreich.gv.at/landingpages/reisepass.html"
+            }
+          ]
+        },
+        "ar": {
+          "label": "التقديم على جواز سفر جديد",
+          "labelShort": "جواز السفر",
+          "sub": "عند انتهاء الصلاحية أو الفقدان أو السرقة أو تغيير الاسم",
+          "badge": "تحقق من الموعد",
+          "description": "إذا انتهت صلاحية جواز سفرك أو فُقد أو سُرق أو لم يعد يطابق بياناتك الحالية، فستحتاج في كثير من الحالات إلى جواز جديد. بعض جهات إصدار الجوازات تعمل بالمواعيد، لذا من الأفضل التحقق من ذلك مسبقًا.",
+          "warning": "مهم: قد تكون هناك متطلبات إضافية للسفر حسب بلد الوجهة، مثل حد أدنى لصلاحية الجواز. والمعلومات الرسمية الحالية هي المرجع المعتمد.",
+          "steps": [
+            {
+              "title": "حدّد سبب طلب الجواز الجديد",
+              "desc": "تحقق أولًا مما إذا كان الأمر يتعلق بانتهاء الصلاحية أو الفقدان أو السرقة أو تغيير الاسم أو حالة أخرى شائعة."
+            },
+            {
+              "title": "تحقق من الجهة المختصة والموعد",
+              "desc": "تحقق من موقع الجهة المختصة لمعرفة ما إذا كنت تحتاج إلى موعد أو يمكن التقديم من دون موعد."
+            },
+            {
+              "title": "حضّر المستندات",
+              "desc": "حضّر المستندات المعتادة. وقد تكون هناك حاجة إلى إثباتات إضافية حسب الحالة."
+            },
+            {
+              "title": "قدّم الطلب شخصيًا",
+              "desc": "يُقدَّم الطلب عادةً شخصيًا لدى جهة إصدار الجوازات. وتوجد قواعد إضافية للقاصرين."
+            }
+          ],
+          "docs": [
+            "جواز السفر القديم إن وجد",
+            "صورة جواز وفق المتطلبات الحالية",
+            "جواز السفر أو بطاقة الهوية لإثبات الشخصية",
+            "إثباتات تغيير الاسم أو الفقدان أو السرقة عند الحاجة"
+          ],
+          "links": [
+            {
+              "label": "جواز السفر - نظرة عامة",
+              "url": "https://www.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass.html"
+            },
+            {
+              "label": "جواز السفر - إصدار جديد",
+              "url": "https://eausweise.oesterreich.gv.at/themen/persoenliche_dokumente_und_bestaetigungen/reisepass/Seite.020100.html"
+            },
+            {
+              "label": "طلب جواز السفر - PDF",
+              "url": "https://www.oesterreich.gv.at/dam/jcr%3Ac3739a08-078f-4647-8be3-2a23ca9fa8fd/Antrag_auf_Reisepass_140317.pdf"
+            },
+            {
+              "label": "خدمة التذكير بالوثائق",
+              "url": "https://eausweise.oesterreich.gv.at/landingpages/reisepass.html"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ecard",
+      "icon": "shield",
+      "iconColor": "#166534",
+      "iconBg": "#DCFCE7",
+      "urgency": "info",
+      "translations": {
+        "de": {
+          "label": "e-card / EKVK",
+          "labelShort": "e-card",
+          "sub": "Krankenversicherung nachweisen und EKVK prüfen",
+          "badge": "Versicherung",
+          "description": "Die e-card weist deinen Krankenversicherungsschutz nach. Auf der Rückseite befindet sich die Europäische Krankenversicherungskarte, die innerhalb der EU, des EWR und der Schweiz wichtig sein kann.",
+          "warning": "Gut zu wissen: Auf der e-card selbst werden keine medizinischen Daten gespeichert. Je nach Situation können Lichtbild- oder Gültigkeitsthemen relevant sein.",
+          "steps": [
+            {
+              "title": "Prüfen, wofür du die Karte brauchst",
+              "desc": "Schau zuerst, ob es um den normalen Arztbesuch in Österreich, die EKVK für Reisen oder eine Aktualisierung der Karte geht."
+            },
+            {
+              "title": "Daten auf der Karte kontrollieren",
+              "desc": "Prüf Name, Nummer und bei Bedarf auch die Angaben auf der Rückseite der Karte."
+            },
+            {
+              "title": "Bei Problemen den Versicherungsträger kontaktieren",
+              "desc": "Wenn die Karte fehlt, abgelaufen wirkt oder ein Lichtbild nachgereicht werden muss, wende dich an deinen zuständigen Versicherungsträger."
+            },
+            {
+              "title": "Vor Reisen EKVK extra prüfen",
+              "desc": "Vor einer Reise schau dir rechtzeitig an, ob die EKVK auf der Rückseite gültig und für dein Reiseziel passend ist."
+            }
+          ],
+          "docs": [
+            "e-card, falls vorhanden",
+            "Lichtbildausweis",
+            "Je nach Fall Nachweise oder Informationen deines Versicherungsträgers",
+            "Für Reisen zusätzlich Unterlagen zur Auslandsversicherung, wenn nötig"
+          ],
+          "links": [
+            {
+              "label": "e-card – Überblick",
+              "url": "https://www.oesterreich.gv.at/themen/gesundheit/elektronisches-gesundheitssystem/ecard.html"
+            },
+            {
+              "label": "e-card – Details",
+              "url": "https://www.oesterreich.gv.at/themen/gesundheit/elektronisches-gesundheitssystem/ecard/ecard.html"
+            },
+            {
+              "label": "e-card – Lexikon",
+              "url": "https://www.oesterreich.gv.at/lexicon/E/Seite.991093.html?do=forward"
+            }
+          ]
+        },
+        "en": {
+          "label": "e-card / EHIC",
+          "labelShort": "e-card",
+          "sub": "Prove health insurance and check your EHIC",
+          "badge": "Insurance",
+          "description": "The e-card proves your health insurance coverage. On the back, it includes the European Health Insurance Card, which can be important within the EU, EEA and Switzerland.",
+          "warning": "Good to know: No medical data is stored on the e-card itself. Depending on the situation, photo or validity issues may matter.",
+          "steps": [
+            {
+              "title": "Check what you need the card for",
+              "desc": "First check whether this is about normal use in Austria, the EHIC for travel or updating the card."
+            },
+            {
+              "title": "Check the details on the card",
+              "desc": "Check the name, number and, if relevant, the details on the back of the card."
+            },
+            {
+              "title": "Contact your insurer if there is a problem",
+              "desc": "If the card is missing, appears expired or a photo has to be provided, contact your responsible insurance provider."
+            },
+            {
+              "title": "Check the EHIC before travelling",
+              "desc": "Before travelling, check in good time whether the EHIC on the back is valid and suitable for your destination."
+            }
+          ],
+          "docs": [
+            "e-card, if available",
+            "Photo ID",
+            "Depending on the case, documents or information from your insurer",
+            "For travel, additional foreign insurance documents if needed"
+          ],
+          "links": [
+            {
+              "label": "e-card – Überblick",
+              "url": "https://www.oesterreich.gv.at/themen/gesundheit/elektronisches-gesundheitssystem/ecard.html"
+            },
+            {
+              "label": "e-card – Details",
+              "url": "https://www.oesterreich.gv.at/themen/gesundheit/elektronisches-gesundheitssystem/ecard/ecard.html"
+            },
+            {
+              "label": "e-card – Lexikon",
+              "url": "https://www.oesterreich.gv.at/lexicon/E/Seite.991093.html?do=forward"
+            }
+          ]
+        },
+        "ru": {
+          "label": "e-card / EKVK",
+          "labelShort": "e-card",
+          "sub": "Подтвердить медицинское страхование и проверить EHIC",
+          "badge": "Страхование",
+          "description": "e-card подтверждает ваше медицинское страхование. На обратной стороне находится Европейская карта медицинского страхования, которая может быть важна в странах ЕС, ЕЭЗ и Швейцарии.",
+          "warning": "Полезно знать: на самой e-card не хранятся медицинские данные. В зависимости от ситуации могут иметь значение фото или срок действия.",
+          "steps": [
+            {
+              "title": "Проверьте, для чего нужна карта",
+              "desc": "Сначала проверьте, идёт ли речь об обычном визите к врачу в Австрии, EHIC для поездки или обновлении карты."
+            },
+            {
+              "title": "Проверьте данные на карте",
+              "desc": "Проверьте имя, номер и при необходимости данные на обратной стороне карты."
+            },
+            {
+              "title": "При проблемах свяжитесь со страховщиком",
+              "desc": "Если карты нет, она выглядит просроченной или требуется фото, обратитесь в свой страховой фонд."
+            },
+            {
+              "title": "Перед поездкой отдельно проверьте EHIC",
+              "desc": "Перед поездкой заранее проверьте, действительна ли EHIC на обратной стороне и подходит ли она для вашей поездки."
+            }
+          ],
+          "docs": [
+            "e-card, если есть",
+            "Удостоверение личности с фотографией",
+            "При необходимости документы или информация от вашего страховщика",
+            "Для поездок при необходимости дополнительные документы по зарубежному страхованию"
+          ],
+          "links": [
+            {
+              "label": "e-card - обзор",
+              "url": "https://www.oesterreich.gv.at/themen/gesundheit/elektronisches-gesundheitssystem/ecard.html"
+            },
+            {
+              "label": "e-card - детали",
+              "url": "https://www.oesterreich.gv.at/themen/gesundheit/elektronisches-gesundheitssystem/ecard/ecard.html"
+            },
+            {
+              "label": "e-card - словарь",
+              "url": "https://www.oesterreich.gv.at/lexicon/E/Seite.991093.html?do=forward"
+            }
+          ]
+        },
+        "tr": {
+          "label": "e-card / EKVK",
+          "labelShort": "e-card",
+          "sub": "Sağlık sigortasını kanıtlama ve EHIC kontrolü",
+          "badge": "Sigorta",
+          "description": "e-card sağlık sigortası kapsamınızı kanıtlar. Arka yüzünde, AB, AEA ve İsviçre içinde önemli olabilen Avrupa Sağlık Sigortası Kartı bulunur.",
+          "warning": "Bilmekte fayda var: e-card üzerinde tıbbi veri saklanmaz. Duruma göre fotoğraf veya geçerlilik konuları önemli olabilir.",
+          "steps": [
+            {
+              "title": "Kartı ne için kullanacağını kontrol et",
+              "desc": "Önce bunun Avusturya’daki normal doktor ziyareti, seyahat için EHIC ya da kart güncellemesi olup olmadığını kontrol edin."
+            },
+            {
+              "title": "Kart üzerindeki verileri kontrol et",
+              "desc": "Kart üzerindeki adı, numarayı ve gerekiyorsa arka yüzündeki bilgileri kontrol edin."
+            },
+            {
+              "title": "Sorun varsa sigorta kurumuyla iletişime geç",
+              "desc": "Kart eksikse, süresi geçmiş görünüyorsa veya fotoğraf eklenmesi gerekiyorsa sorumlu sigorta kurumuna başvurun."
+            },
+            {
+              "title": "Seyahatten önce EHIC’i ayrıca kontrol et",
+              "desc": "Yolculuktan önce kartın arkasındaki EHIC’in geçerli olup olmadığını ve seyahatiniz için uygun olup olmadığını zamanında kontrol edin."
+            }
+          ],
+          "docs": [
+            "Varsa e-card",
+            "Fotoğraflı kimlik",
+            "Gerekirse sigorta kurumunuzdan belgeler veya bilgiler",
+            "Seyahatler için gerekirse yurt dışı sigortası belgeleri"
+          ],
+          "links": [
+            {
+              "label": "e-card - genel bakış",
+              "url": "https://www.oesterreich.gv.at/themen/gesundheit/elektronisches-gesundheitssystem/ecard.html"
+            },
+            {
+              "label": "e-card - ayrıntılar",
+              "url": "https://www.oesterreich.gv.at/themen/gesundheit/elektronisches-gesundheitssystem/ecard/ecard.html"
+            },
+            {
+              "label": "e-card - sözlük",
+              "url": "https://www.oesterreich.gv.at/lexicon/E/Seite.991093.html?do=forward"
+            }
+          ]
+        },
+        "uk": {
+          "label": "e-card / EKVK",
+          "labelShort": "e-card",
+          "sub": "Підтвердити медичне страхування та перевірити EHIC",
+          "badge": "Страхування",
+          "description": "e-card підтверджує ваше медичне страхування. На звороті міститься Європейська картка медичного страхування, яка може бути важливою в країнах ЄС, ЄЕЗ і Швейцарії.",
+          "warning": "Корисно знати: на самій e-card не зберігаються медичні дані. Залежно від ситуації можуть бути важливими фото або строк дії.",
+          "steps": [
+            {
+              "title": "Перевірте, для чого потрібна картка",
+              "desc": "Спочатку перевірте, чи йдеться про звичайний візит до лікаря в Австрії, EHIC для подорожі чи оновлення картки."
+            },
+            {
+              "title": "Перевірте дані на картці",
+              "desc": "Перевірте ім’я, номер і за потреби дані на звороті картки."
+            },
+            {
+              "title": "У разі проблем зверніться до страхової установи",
+              "desc": "Якщо картки немає, вона виглядає простроченою або потрібно додати фото, зверніться до свого страхового фонду."
+            },
+            {
+              "title": "Перед поїздкою окремо перевірте EHIC",
+              "desc": "Перед поїздкою завчасно перевірте, чи EHIC на звороті дійсна і чи підходить для вашої подорожі."
+            }
+          ],
+          "docs": [
+            "e-card, якщо є",
+            "Посвідчення особи з фото",
+            "За потреби документи або інформація від вашої страхової установи",
+            "Для подорожей за потреби додаткові документи щодо страхування за кордоном"
+          ],
+          "links": [
+            {
+              "label": "e-card - огляд",
+              "url": "https://www.oesterreich.gv.at/themen/gesundheit/elektronisches-gesundheitssystem/ecard.html"
+            },
+            {
+              "label": "e-card - деталі",
+              "url": "https://www.oesterreich.gv.at/themen/gesundheit/elektronisches-gesundheitssystem/ecard/ecard.html"
+            },
+            {
+              "label": "e-card - словник",
+              "url": "https://www.oesterreich.gv.at/lexicon/E/Seite.991093.html?do=forward"
+            }
+          ]
+        },
+        "ar": {
+          "label": "e-card / EKVK",
+          "labelShort": "e-card",
+          "sub": "إثبات التأمين الصحي والتحقق من بطاقة EHIC",
+          "badge": "التأمين",
+          "description": "تثبت e-card تغطيتك بالتأمين الصحي. وعلى الجهة الخلفية توجد بطاقة التأمين الصحي الأوروبية التي قد تكون مهمة داخل الاتحاد الأوروبي والمنطقة الاقتصادية الأوروبية وسويسرا.",
+          "warning": "من المفيد معرفته: لا يتم تخزين بيانات طبية على e-card نفسها. وقد تكون مسائل الصورة أو الصلاحية مهمة حسب الحالة.",
+          "steps": [
+            {
+              "title": "تحقق مما تحتاج البطاقة لأجله",
+              "desc": "تحقق أولًا مما إذا كان الأمر يتعلق بزيارة طبيب عادية في النمسا أو بطاقة EHIC للسفر أو تحديث البطاقة."
+            },
+            {
+              "title": "تحقق من البيانات الموجودة على البطاقة",
+              "desc": "تحقق من الاسم والرقم وعند الحاجة من البيانات الموجودة على الجهة الخلفية للبطاقة."
+            },
+            {
+              "title": "اتصل بجهة التأمين إذا كانت هناك مشكلة",
+              "desc": "إذا كانت البطاقة مفقودة أو تبدو منتهية أو كان يلزم تقديم صورة، فاتصل بجهة التأمين المسؤولة."
+            },
+            {
+              "title": "تحقق من EHIC قبل السفر",
+              "desc": "قبل السفر تحقق في الوقت المناسب مما إذا كانت EHIC على الجهة الخلفية سارية ومناسبة لوجهتك."
+            }
+          ],
+          "docs": [
+            "e-card إن وجدت",
+            "هوية تحمل صورة",
+            "عند الحاجة مستندات أو معلومات من جهة التأمين",
+            "للسفر عند الحاجة مستندات إضافية بشأن التأمين الخارجي"
+          ],
+          "links": [
+            {
+              "label": "e-card - نظرة عامة",
+              "url": "https://www.oesterreich.gv.at/themen/gesundheit/elektronisches-gesundheitssystem/ecard.html"
+            },
+            {
+              "label": "e-card - التفاصيل",
+              "url": "https://www.oesterreich.gv.at/themen/gesundheit/elektronisches-gesundheitssystem/ecard/ecard.html"
+            },
+            {
+              "label": "e-card - المعجم",
+              "url": "https://www.oesterreich.gv.at/lexicon/E/Seite.991093.html?do=forward"
+            }
+          ]
+        }
+      }
     }
   ]
 }
