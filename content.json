@@ -1,5 +1,5 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "lastUpdated": "2026-06-03",
   "modules": [
     {
@@ -15,7 +15,7 @@
           "sub": "Neuen Haupt- oder Nebenwohnsitz melden",
           "badge": "3 Tage",
           "description": "Wenn du in Österreich in eine Wohnung, ein Haus oder ein Zimmer einziehst, musst du deinen Wohnsitz normalerweise innerhalb von drei Tagen anmelden. Das geht je nach Fall online oder mit Meldezettel bei der Meldebehörde.",
-          "warning": "TEST 2026-06-03: Für einen neuen Wohnsitz gilt normalerweise die 3-Tage-Frist. Wenn du das versäumst, kann es teuer werden.",
+          "warning": "Wichtig: Für einen neuen Wohnsitz gilt normalerweise die 3-Tage-Frist. Wenn du das versäumst, kann es teuer werden.",
           "steps": [
             {
               "title": "Prüfen, ob du online melden kannst",
